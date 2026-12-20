@@ -1,0 +1,847 @@
+Very Easy,Easy,Medium,,Hard,,
+#,Title,URL,URL2,출처,문제설명,난이도
+A001,Assign Cookies,leet,https://leetcode.com/problems/assign-cookies/,leetcode,최대한 많은 아이들에게 만족할 만한 쿠키를 주어야 한다. 쿠키 사이즈 (int[ ] g)와 아이들이 만족하는 쿠키 사이즈(int[ ] s)가 매개변수로 주어지는 함수를 작성한다.,Easy
+A002,Pascal's Triangle,leet,https://leetcode.com/problems/pascals-triangle/,leetcode,"파스칼 삼각형의 rowNumber가 주어졌을 때, 그 삼각형의 각 값을 배열의 형태로 return하는 함수 작성한다.",Easy
+A003,Plus One,leet,https://leetcode.com/problems/plus-one/,leetcode,"주어진 정수 배열을 하나의 정수 값이라고 생각했을 때, 그 정수에 1을 더한 값을 다시 배열의 형태로 return 하는 함수를 작성한다.",Easy
+A004,나누어 떨어지는 숫자 배열,programmers,https://programmers.co.kr/learn/courses/30/lessons/12910,programmers,array의 각 element 중 divisor로 나누어 떨어지는 값을 오름차순으로 정렬한 배열을 반환,Very Easy
+A005,스킬트리,programmers,https://programmers.co.kr/learn/courses/30/lessons/49993,programmers,"skill(String), skill_trees(String[] skill_trees)가 매개변수로 주어진다. skill 순서에 맞는 skill_trees의 개수를 return하는 함수를 작성한다.",Easy
+A006,문자열 내 p와 y의 개수,programmers,https://programmers.co.kr/learn/courses/30/lessons/12916,programmers,"대문자와 소문자가 섞여있는 문자열 s가 주어집니다. s에 'p'의 개수와 'y'의 개수를 비교해 같으면 True, 다르면 False를 return ",Very Easy
+A007,음계 판별하기,acmicpc,https://www.acmicpc.net/problem/2920,백준,"8개의 숫자를 입력 받고 이 숫자들이 오름차순 정렬일 경우 ascending, 내림차순 정렬 일 경우 descending, 이 둘이 아니라면 mixed를 출력한다.",Very Easy
+A008,평균은 넘겠지,acmicpc,https://www.acmicpc.net/problem/4344,백준,테스트 케이스(학생들의 점수)를 입력 받고 케이스마다 한 줄씩 평균을 넘는 학생들의 비율을 반올림하여 소수점 셋째 자리까지 출력한다.,Very Easy
+A009,문자열 다루기 기본,programmers,https://programmers.co.kr/learn/courses/30/lessons/12918,programmers,"문자열 s의 길이가 4 혹은 6이고, 숫자로만 구성돼있는지 확인해주는 함수 작성",Very Easy
+A010,문자열 압축,programmers,https://programmers.co.kr/learn/courses/30/lessons/60057,programmers,"문자열 s가 주어졌을 때, 1개 이상 단위로 문자열을 잘라 압축하여 표현한 문자열 중 가장 짧은 것의 길이를 구하는 문제.",Easy
+A011,실패율,programmers,https://programmers.co.kr/learn/courses/30/lessons/42889,programmers,"스테이지 개수 N과 스테이지 현황 배열 stages가 주어졌을 때, N개의 스테이지 각각의 실패율을 구하는 문제.",Easy
+A012,Count Primes,leet,https://leetcode.com/problems/count-primes/,leetcode,음이 아닌 숫자 n보다 작은 소수의 개수 세기.,Easy
+A013,Single Number,leet,https://leetcode.com/problems/single-number/,leetcode,비어 있지 않은 정수 배열이 주어지면 모든 요소는 하나를 제외하고 두 번 나타난다. 그 하나를 찾기.,Very Easy
+A014,Summary Ranges,leet,https://leetcode.com/problems/summary-ranges/,leetcode,배열의 모든 숫자를 정확하게 포함하는 가장 작은 정렬된 범위 목록을 반환,Easy
+A015,검증수,acmicpc,https://www.acmicpc.net/problem/2475,백준,"고유번호 5자리의 숫자들이 빈칸을 사이에 두고 하나씩 주어지면, 각 숫자를 제곱한 수들의 합을 10으로 나눈 나머지를 구하는 문제",Very Easy
+A016,구명보트,programmers,https://programmers.co.kr/learn/courses/30/lessons/42885,programmers,"두명씩 옮길 수 있고 한계무게가 있는 구명보트가 있을 때, 사람들을 옮기는 최소한의 횟수를 구하는 문제.",Easy
+A017,방 번호,acmicpc,https://www.acmicpc.net/problem/1475,백준,"방 번호 N을 만들기 위해 필요한 숫자 세트의 개수를 구하는 문제. 단, 6과 9는 뒤집어서 서로로 이용할 수 있다.",Very Easy
+A018,보물,acmicpc,https://www.acmicpc.net/problem/1026,백준,정수 배열 A와 B의 각 값을 곱하는 프로그램이다. 결과 값을 가장 작게 만들기 위해 A의 수를 재배열 하여 최솟값을 출력하는 문제,Very Easy
+A019,숫자의 개수,acmicpc,https://www.acmicpc.net/problem/2577,백준,"세 개의 자연수 A, B, C가 주어질 때 A × B × C를 계산한 결과에 0부터 9까지 각각의 숫자가 몇 번씩 쓰였는지를 구하는 문제",Very Easy
+A020,지능형 기차,acmicpc,https://www.acmicpc.net/problem/2455,백준,"4개의 역에 대해 기차에서 내린 사람 수와 탄 사람 수가 주어졌을 때, 기차에 사람이 가장 많을 때의 사람 수를 계산하는 문제",Very Easy
+A021,플러그,acmicpc,https://www.acmicpc.net/problem/2010,백준,"하나의 플러그가 있고, N개의 멀티탭이 있다. 각 멀티탭은 몇 개의 플러그로 이루어져 있다고 한다. 최대 몇 대의 컴퓨터를 전원에 연결할 수 있는지 출력하는 문제",Very Easy
+A022,핸드폰 요금,acmicpc,https://www.acmicpc.net/problem/1267,백준,"통화 시간 목록이 주어졌을 때, 청구 방식이 다른 두 가지 요금제 중 더 저렴한 요금제를 구하는 문제.",Very Easy
+A023,Add Digits,leet,https://leetcode.com/problems/add-digits/,leetcode,정수가 주어지면 결과가 한 자리만 될 때까지 모든 숫자를 반복해서 추가하고 반환하는 문제,Easy
+A024,Lemonade Change,leet,https://leetcode.com/problems/lemonade-change/,leetcode,"정수 배열 청구서가 주어졌을 때, 모든 고객에게 정확한 거스름돈을 제공할 수 있으면 true를 반환하고 그렇지 않으면 false를 반환한다. ",Easy
+A025,Power of Four,leet,https://leetcode.com/problems/power-of-four/,leetcode,"정수 n이 주어지고, 이 수가 4의 거듭 제곱인지 아닌지 판별하는 문제",Easy
+A026,하샤드 수,programmers,https://programmers.co.kr/learn/courses/30/lessons/12947,programmers,양의 정수 x의 각 자리수의 합으로 x가 나누어졌을 때 나머지가 0인지 아닌지 판별하는 문제이다. ,Very Easy
+A027,큰 수 만들기,programmers,https://programmers.co.kr/learn/courses/30/lessons/42883,programmers,어떤 숫자에서 k개의 수를 제거했을 때 얻을 수 있는 가장 큰 숫자를 구하는 문제,Easy
+A028,큰 수 A+B,acmicpc,https://www.acmicpc.net/problem/10757,백준,"크기가 큰 두 정수 A와 B를 입력받은 다음, A+B를 출력하는 문제",Very Easy
+A029,문문문,acmicpc,https://www.acmicpc.net/problem/17210,백준,문을 규칙에 맞는 방법으로 열어야하도록 시스템을 구성하였다.  문의 개수를 입력받고 문을 여는 방법을 한줄에 하나씩 출력한다.,Easy
+A030,좋은 날 싫은 날,acmicpc,https://www.acmicpc.net/problem/17211,백준,"N일 뒤의 재현이의 기분이 좋은 날일 확률과 싫은 날일 확률에 1,000을 곱해 소수점 첫째자리에서 반올림한 수를 차례대로 출력한다.",Easy
+A031,초콜릿 자르기,acmicpc,https://www.acmicpc.net/problem/2163,백준,"초콜릿의 크기가 주어졌을 때, 이를 1×1 크기의 초콜릿으로 쪼개기 위한 최소 쪼개기 횟수를 구하는 문제",Very Easy
+A032,부녀회장이 될테야,acmicpc,https://www.acmicpc.net/problem/2775,백준,"주어지는 양의 정수 k와 n에 대해 k층에 n호에는 몇 명이 살고 있는지 출력한다. 단, 아파트에는 0층부터 있고 각층에는 1호부터 있으며, 0층의 i호에는 i명이 산다.",Easy
+A033,나는 요리사다,acmicpc,https://www.acmicpc.net/problem/2953,백준,총 다섯 개 줄에 각 참가자가 얻은 네 개의 평가 점수가 공백으로 구분되어 주어진다. 우승자의 번호와 그가 얻은 점수를 출력하는 문제,Very Easy
+A034,나머지,acmicpc,https://www.acmicpc.net/problem/3052,백준,"수 10개를 입력받은 뒤, 이를 42로 나눈 나머지를 구한다. 그 다음 서로 다른 값이 몇 개 있는지 출력하는 문제",Very Easy
+A035,화성 수학,acmicpc,https://www.acmicpc.net/problem/5355,백준,문제에 화성 수학식에 대한 설명이 주어진다. 화성 수학식이 입력으로 주어지면 그 계산 값을 출력하는 문제,Very Easy
+A036,숫자 골라내기  (목록 중 1번),codeground,https://www.codeground.org/practice%201%EB%B2%88%20%EB%AC%B8%EC%A0%9C,codeground,N개의 정수들 중에서 홀수번 나타나는 숫자들을 모두 XOR 연산을 한 결과 값을 출력한다. ,Easy
+A037,Self Dividing Numbers,leet,https://leetcode.com/problems/self-dividing-numbers/,leetcode,"두 정수가 주어졌을 때, 그 범위 안의 자기 분할 숫자를 구하는 문제. 자기 분할 숫자란 포함된 모든 숫자로 나눌 수 있는 수이다.",Easy
+A038,Sqrt(x),leet,https://leetcode.com/problems/sqrtx/,leetcode,정수 x가 주어진 경우 x의 제곱근을 계산하여 반환하는 문제,Easy
+A039,Valid Perfect Square,leet,https://leetcode.com/problems/valid-perfect-square/,leetcode,정수가 주어지면 sqrt 함수를 사용하지 않고 정사각형인지 아닌지 판별하는 문제,Easy
+A040,Determine if String Halves Are Alike,leet,https://leetcode.com/problems/determine-if-string-halves-are-alike/,leetcode,"대소문자가 구분된 문자열을 반으로 나누었을 때, 양쪽의 모음 수가 같은 지 구하는 문제.",Easy
+A041,JadenCase 문자열 만들기,programmers,https://programmers.co.kr/learn/courses/30/lessons/12951,programmers,"문자열을 JadenCase(모든 단어의 첫 문자가 대문자이고, 그 외는 소문자인 문자열)로 바꾸는 문제.",Easy
+A042,Backspace String Compare,leet,https://leetcode.com/problems/backspace-string-compare/,leetcode,두 문자열이 주어지는데 '#'은 backspace를 의미한다. 두 문자열을 빈 텍스트 편집기에 입력했을 때 최종 결과가 같은지 다른지 판별하는 문제 ,Easy
+A043,Longest Common Prefix,leet,https://leetcode.com/problems/longest-common-prefix/,leetcode,문자열 배열 중에서 가장 긴 공통 접두사 문자열을 찾는 함수를 작성한다.,Easy
+A044,Student Attendance Record I,leet,https://leetcode.com/problems/student-attendance-record-i/,leetcode,학생들의 출결 사항을 문자로 표현하여 최종 출결 사항을 하나의 문자열로 주어진다. 문제에 주어진 조건에 맞게 출결을 체크하는 함수를 작성한다. ,Easy
+A045,단어 공부,acmicpc,https://www.acmicpc.net/problem/1157,백준,"알파벳 대소문자로 된 단어가 주어지면, 이 단어에서 가장 많이 사용된 알파벳이 무엇인지 알아내는 프로그램을 작성한다.",Very Easy
+A046,농구 경기,acmicpc,https://www.acmicpc.net/problem/1159,백준,농구 선수를 선발할 수 있는 경우에는 가능한 성의 첫 글자를 사전순으로 공백없이 모두 출력하고 그렇지 않으면 PREDAJA를 출력하는 문제,Very Easy
+A047,열개씩 끊어 출력하기,acmicpc,https://www.acmicpc.net/problem/11721,백준,입력으로 주어진 단어를 열 개씩 끊어서 한 줄에 하나씩 출력한다.,Very Easy
+A048,그룹 단어 체커,acmicpc,https://www.acmicpc.net/problem/1316,백준,String을 입력 받아 그 String이 그룹 단어(문제에 조건이 주어짐)인지 아닌지 판별하여 그룹단어인 String의 개수를 출력하는 문제이다. ,Very Easy
+A049,비밀번호 발음하기,acmicpc,https://www.acmicpc.net/problem/4659,백준,문자열을 입력 받고 주어진 조건에 맞는 비밀번호인지 아닌지를 판별하는 문제,Very Easy
+A050,카이사르 암호,acmicpc,https://www.acmicpc.net/problem/5598,백준,입력받은 카이사르 단어를 원래 단어로 고쳐서 출력한다.,Very Easy
+A051,다이얼,acmicpc,https://www.acmicpc.net/problem/5622,백준,"알파벳을 입력 받고, 그 알파벳으로 전화를 걸 때 걸리는 최소 시간을 구하는 문제. 전화를 걸 때 걸리는 시간이 각 알파벳 별로 다르다. ",Very Easy
+A052,OX퀴즈,acmicpc,https://www.acmicpc.net/problem/8958,백준,"OX퀴즈의 결과가 String으로 주어졌을 때, 점수를 구하는 프로그램을 작성한다.",Very Easy
+A053,스택,acmicpc,https://www.acmicpc.net/problem/10828,백준,"정수를 저장하는 스택을 구현하고, 입력으로 주어지는 스택 관련 명령을 처리하는 문제",Very Easy
+A054,크레인 인형뽑기 게임,programmers,https://programmers.co.kr/learn/courses/30/lessons/64061,programmers,"인형을 뽑는 라인의 순서인 moves에 따라 board에서 인형을 뽑을 때, 인형이 연속으로 2개 있으면 터진다. 터져서 사라진 인형의 갯수를 구하는 문제.",Easy
+A055,Remove Outermost Parentheses,leet,https://leetcode.com/problems/remove-outermost-parentheses/,leetcode,"괄호 문자열이 주어질 때, primitive 분해를 하고 가장 바깥쪽 괄호를 제거 하는 문제",Easy
+A056,Next Greater Element I,leet,https://leetcode.com/problems/next-greater-element-i/,leetcode,"두 배열 num1,num2가 주어질때 두개의 값이 같아지는 num2의 인덱스를 구하고, nums2[j] 다음으로 큰 요소를 계산하는 문제 ",Easy
+A057,쿠키 구입,programmers,https://programmers.co.kr/learn/courses/30/lessons/49995,programmers,"쿠키 개수가 들어있는 cookie 배열이 있을 때, l~m번까지와 m+1~r까지의 합이 같은 경우 중, 총합이 가장 큰 경우를 구하는 문제.",Easy
+A058,Reverse Linked List,leet,https://leetcode.com/problems/reverse-linked-list/,leetcode,"singly linked list가 주어졌을 때, 반대로 출력하는 문제.",Easy
+A059,시험 공부  (목록 중 3번),codeground,https://www.codeground.org/practice%20%203%EB%B2%88%20%EB%AC%B8%EC%A0%9C,codeground,"정수들이 주어졌을 때, 내림차순으로 정렬한 후 앞에서부터 K개를 합을 구하는 문제.",Easy
+A060,Baseball Game,leet,https://leetcode.com/problems/baseball-game/,leetcode,주어진 배열의 값들을 연산하여 결과를 내는 문제. 단 특수한 연산을 해야하는 값이 존재한다.,Easy
+A061,Excel Sheet Column Title,leet,https://leetcode.com/problems/excel-sheet-column-title/,leetcode,"정수가 주어졌을 때, 해당 정수 열 번호가 Excel 시트에 나타나는 대로 반환하는 문제. (ex) 701 --> ZY)",Easy
+A062,2016년,programmers,https://programmers.co.kr/learn/courses/30/lessons/12901,programmers,"두 수 a ,b를 입력받아 2016년 a월 b일이 무슨 요일인지 구하는 문제.",Easy
+A063,Add Binary,leet,https://leetcode.com/problems/add-binary/,leetcode,"두 숫자를 가진 두 문자열이 주어졌을 때, 두 수의 합을 문자열로 출력하는 문제.",Easy
+A064,Height Checker,leet,https://leetcode.com/problems/height-checker/,leetcode,heights[i] != expected[i]인 인덱스의 수를 반환,Easy
+A065,좌표 정렬하기,acmicpc,https://www.acmicpc.net/problem/11650,백준,"N개의 좌표가 주어졌을 때, 좌표들을 x좌표가 증가하는 순으로 정렬하는 문제. 이 때, x좌표가 같으면 y좌표가 증가하는 순서로 정렬.",Easy
+A066,소트인사이드,acmicpc,https://www.acmicpc.net/problem/1427,백준,주어진 수의 각 자리수를 내림차순으로 정렬하는 문제.,Easy
+A067,Remove All Adjacent Duplicates In String,leet,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/,leetcode,"문자열이 주어졌을 때, 이웃한 두 문자가 같으면 제거해야 하는 문제. 이 때, 제거 후의 문자열에서도 이웃한 두 문자가 같으면 계속 제거해야 한다.",Easy
+A068,큐 2,acmicpc,https://www.acmicpc.net/problem/18258,백준,"정수를 저장하는 큐를 구현하고, 입력으로 주어지는 큐 관련 명령을 처리하는 문제",Easy
+A069,요세푸스 문제 0,acmicpc,https://www.acmicpc.net/problem/11866,백준,"N명이 원을 그리며 앉아있고 양의 정수 K가 주어졌을 때, 순서대로 K번째 사람을 제거한다. 이 때, 원에서 사람들이 제거되는 순서를 (N, K)-요세푸스 순열이라 한다. N, K가 주어지면 요세푸스 순열을 구하는 문제.",Easy
+A070,카드2,acmicpc,https://www.acmicpc.net/problem/2164,백준,"N장의 카드에는 차례로 1부터 N까지의 번호가 있다. N이 주어졌을 때, 제일 위에 있는 카드를 바닥에 버린 후, 제일 위에 있는 카드를 제일 아래에 있는 카드 밑으로 옮기는 동작을 반복한다. 이 동작을 반복했을 때, 제일 마지막에 남게 되는 카드를 구하는 프로그램이다.",Easy
+A071,Implement Queue using Stacks,leet,https://leetcode.com/problems/implement-queue-using-stacks/,leetcode,"스택(stack)을 사용하여 큐(Queue)의 push, pop, peek, empty를 구현하는 문제",Easy
+A072,Day of the Year,leet,https://leetcode.com/problems/day-of-the-year/,leetcode,"YYY-MM-DD 형식의 날짜를 나타내는 문자열이 주어지고, 해당 연도 일 수를 반환하는 함수 작성",Easy
+A073,Fizz Buzz,leet,https://leetcode.com/problems/fizz-buzz/,leetcode,"3과 5의 배수 자리에는 ""FizzBuzz"" 를 넣고, 3의 배수에는 ""Fizz"", 5의 배수에는 ""Buzz""를 넣는다. 나머지는 숫자로 넣은 리스트를 반환하는 함수 작성",Easy
+A074,Valid Palindrome,leet,https://leetcode.com/problems/valid-palindrome/,leetcode,문자열이 지정된 경우 영숫자 문자만 고려하고 대소문자를 무시하여 Palindrome인지 확인하는 문제,Easy
+A075,가장 큰 수,programmers,https://programmers.co.kr/learn/courses/30/lessons/42746,programmers,"0 또는 양의 정수가 주어졌을 때, 정수를 이어 붙여 만들 수 있는 가장 큰 수를 알아내기",Easy
+A076,염라대왕의 이름 정렬 ,swexpert,https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWqU0zh6rssDFARG&categoryId=AWqU0zh6rssDFARG&categoryType=CODE&problemTitle=%EC%A0%95%EB%A0%AC&orderBy=FIRST_REG_DATETIME&selectCodeLang=ALL&select-1=&pageSize=10&pageIndex=1,swexpert,"이름의 길이가 짧을수록 이 앞에 있고, 같은 길이면 사전 순으로 앞에 있도록 정렬",Easy
+A077,점수 계산,acmicpc,https://www.acmicpc.net/problem/2822,백준,"참가자의 8개 문제 점수가 주어졌을 때, 총 점수를 구하는 프로그램",Easy
+A078,H-Index,programmers,https://programmers.co.kr/learn/courses/30/lessons/42747,programmers,"어떤 과학자가 발표한 논문의 인용 횟수를 담은 배열 citations가 매개변수로 주어질 때, 이 과학자의 H-Index를 return",Easy
+A079,K번째수,programmers,https://programmers.co.kr/learn/courses/30/lessons/42748,programmers,"배열 array의 i번째 숫자부터 j번째 숫자까지 자르고 정렬했을 때, k번째에 있는 수를 구하기",Easy
+A080,Majority Element,leet,https://leetcode.com/problems/majority-element/,leetcode,"주어진 정수 배열의 size를 N이라 했을 때, N/2보다 많이 존재하는 수를 구하는 문제.",Easy
+A081,N번째 큰 수,acmicpc,https://www.acmicpc.net/problem/2693,백준,"배열 A가 주어졌을 때, N번째 큰 값을 출력하는 프로그램",Easy
+A082,나이순 정렬,acmicpc,https://www.acmicpc.net/problem/10814,백준,"나이와 이름이 주어졌을 때, 나이 순으로 나이와 이름을 정렬하는 문제.",Easy
+A083,중복 빼고 정렬하기,acmicpc,https://www.acmicpc.net/problem/10867,백준,"N개의 정수가 주어졌을 때, 중복을 제외하고 오름차순으로 정렬하는 문제.",Easy
+A084,접미사 배열,acmicpc,https://www.acmicpc.net/problem/11656,백준,주어진 문자열의 모든 접미사를 사전순으로 정렬하여 출력하는 문제.,Easy
+A085,시리얼 번호,acmicpc,https://www.acmicpc.net/problem/1431,백준,알파벳 대문자와 숫자로만 이루어진 문자열을 정렬해서 출력하는 문제.,Easy
+A086,숫자 놀이,acmicpc,https://www.acmicpc.net/problem/1755,백준,"두 개의 정수가 주어졌을 때, 정수를 각 자리 숫자를 하나씩 읽었을 때를 기준으로 사전순으로 정렬하여 출력하는 문제.",Easy
+A087,Maximum Units on a Truck,leet,https://leetcode.com/problems/maximum-units-on-a-truck/,leetcode,트럭에 실을 수 있는 총 최대  단위 수를 반환,Easy
+A088,Min Stack,leet,https://leetcode.com/problems/min-stack/,leetcode,"일정 시간 내에 최소한의 항목을 검색하여 push, pop, top 기능을 가진 스택을 구현하는 문제",Easy
+A089,Convert Sorted Array to Binary Search Tree,leet,https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/,leetcode,"오름차순으로 정렬된 정수 배열이 있을 때, height-balanced binary search tree로 변환하는 문제.",Easy
+A090,Remove Duplicates from Sorted Array,leet,https://leetcode.com/problems/remove-duplicates-from-sorted-array/,leetcode,"정렬된 수의 배열이 주어졌을 때, 배열 속 중복된 수를 제거한 후 길이를 출력하는 문제. 이 때, 새로운 배열 등을 생성하지 않아야 한다.",Easy
+A091,Remove Element,leet,https://leetcode.com/problems/remove-element/,leetcode,정수 배열 nums와 정수 val이 주어지면 nums에서 val의 모든 항목을 제자리에서 제거하기,Easy
+A092,Sort Array By Parity II,leet,https://leetcode.com/problems/sort-array-by-parity-ii/,leetcode,"정수 배열의 값이 홀수일때 그 인덱스도 홀수, 값이 짝수일때 그 인덱스도 짝수가 되도록 정렬하는 문제",Easy
+A093,Merge Sorted Array,leet,https://leetcode.com/problems/merge-sorted-array/,leetcode,내림차순으로 정렬되어 있지 않은 두 배열을 하나로 병합하여 내림차순으로 정렬,Easy
+A094,크로아티아 알파벳,acmicpc,https://www.acmicpc.net/problem/2941,백준,"단어가 주어졌을 때, 몇 개의 크로아티아 알파벳으로 이루어져 있는지 출력한다.",Easy
+A095,Valid Phone Numbers,leet,https://leetcode.com/problems/valid-phone-numbers/,leetcode,전화번호 목록을 포함하는 텍스트 파일이 주어질때 모든 유효한 전화번호를 출력하는 bash 스크립트를 작성하는 문제,Easy
+A096,Number of 1 Bits,leet,https://leetcode.com/problems/number-of-1-bits/,leetcode,부호 없는 정수를 받아 '1' 비트 수(Hamming Weight)를 반환하는 함수를 작성하는 문제,Easy
+A097,Two Sum II - Input Array is Sorted,leet,https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/,leetcode,내림차순으로 정렬되어 있는 1 인덱스 배열의 정수 배열이 주어질때 특정 목표 숫자에 합해지는 두 숫자를 찾는 문제,Easy
+A098,Intersection of Two Linked Lists,leet,https://leetcode.com/problems/intersection-of-two-linked-lists/,leetcode,두 개의 단일 연결 목록의 헤드가 주어지면 두 목록이 교차하는 노드를 반환하는 문제,Easy
+A099,Valid Parentheses,leet,https://leetcode.com/problems/valid-parentheses/,leetcode,bracket으로 구성된 문자가 유효한지 확인하는 문제,Easy
+A100,Range Sum of BST,leet,https://leetcode.com/problems/range-sum-of-bst/,leetcode,Binary Search Tree의 루트노드와 두 정수가 주어질 때 두 수사이 포함 범위에 있는 값을 가진 모든 노드의 합을 구하는 문제,Easy
+A101,Fair Candy Swap,leet,https://leetcode.com/problems/fair-candy-swap/,leetcode,두 사람이 가지고 있는 사탕의 총량이 같게 하기 위해 서로 반드시 교환해야 하는 사탕의 수를 구하는 문제,Easy
+A102,Transpose Matrix,leet,https://leetcode.com/problems/transpose-matrix/,leetcode,"2D 정수 배열 행렬이 주어질 때, 행렬의 transpose를 반환하는 문제",Very Easy
+A103,Unique Morse Code Words,leet,https://leetcode.com/problems/unique-morse-code-words/,leetcode,"주어진 문자들을 각각 모스 부호로 변환할 때, 다른 변환인 것의 개수를 찾는 문제",Easy
+A104,욱제는 효도쟁이야!!,acmicpc,https://www.acmicpc.net/problem/14487,백준,원형 산책로(그래프)에서 모든 마을(노드)를 방문 하기 위한 최소이동비용을 계산,Very Easy
+A105,분수찾기,acmicpc,https://www.acmicpc.net/problem/1193,백준,"주어진 규칙에 맞게 배열에 분수를 저장하고, 규칙에 맞게 배열을 탐색",Very Easy
+A106,등장하지 않는 문자의 합,acmicpc,https://www.acmicpc.net/problem/3059,백준,주어진 문자열에서 등징하지 않는 문자의 아스키코드를 더하는 문제,Easy
+A107,쉽게 푸는 문제,acmicpc,https://www.acmicpc.net/problem/1292,백준,주어진 규칙에 맞게 배열을 만들고 그 배열에서 부분합을 구하는 문제,Very Easy
+A108,수 뒤집기,acmicpc,https://www.acmicpc.net/problem/3062,백준,원래의 수와 뒤집은 수를 더한 것이 팰린드롬인지 판별,Very Easy
+A109,벨트,acmicpc,https://www.acmicpc.net/problem/10834,백준,벨트간 회전수 비를 이용해 최종 바퀴의 회전수를 구하는 문제,Easy
+A110,거스름돈,acmicpc,https://www.acmicpc.net/problem/5585,백준,그리디 알고리즘을 적용할 수 있는 거스름돈 문제,Very Easy
+A111,3000번 버스,acmicpc,https://www.acmicpc.net/problem/9546,백준,주어진 규칙에 맞게 정류장의 갯수에 따른 승객의 수를 구하는 문제,Easy
+A112,기타줄,acmicpc,https://www.acmicpc.net/problem/1049,백준,주어진 기타줄을 최소로 사기 위한 그리디 알고리즘을 적용하는 문제,Easy
+A113,연결 요소의 갯수,acmicpc,https://www.acmicpc.net/problem/11724,백준,주어진 그래프에서 연결 요소 갯수를 구하는 문제,Easy
+A114,Prime Arrangements,leet,https://leetcode.com/problems/prime-arrangements/,leetcode,소수가 소수 인덱스(1-인덱스)에 있도록 1에서 n까지의 순열 수를 반환하는 문제,Easy
+A115,Maximum Number of Balloons,leet,https://leetcode.com/problems/maximum-number-of-balloons/,leetcode,"주어진 텍스트를 활용하여 ""balloon""이라는 단어를 최대한 많이 만드는 문제",Very Easy
+A116,Day of the Week,leet,https://leetcode.com/problems/day-of-the-week/,leetcode,날짜가 주어지면 해당 날짜의 해당 요일을 반환하는 문제,Easy
+A117,Distance Between Bus Stops,leet,https://leetcode.com/problems/distance-between-bus-stops/,leetcode,지정된 시작 정류장과 목적지 정류장 사이의 최단 거리를 반환하는 문제,Easy
+A118,Move Zeroes,leet,https://leetcode.com/problems/move-zeroes/,leetcode,정수 배열 nums가 주어지면 0이 아닌 요소의 상대적 순서를 유지하면서 모든 0을 끝으로 이동하는 문제,Very Easy
+A119,Guess Number Higher or Lower,leet,https://leetcode.com/problems/guess-number-higher-or-lower/,leetcode,"1부터 n까지의 숫자를 고르면, 선택한 번호를 맞추는 문제",Easy
+A120,Find the Difference,leet,https://leetcode.com/problems/find-the-difference/,leetcode,"두 개의 문자열 s와 t가 제공되었을때, t에 추가된 문자를 반환하는 문제",Easy
+A121,Degree of an Array,leet,https://leetcode.com/problems/degree-of-an-array/,leetcode,nums와 같은 차수를 갖는 nums의 (연속) 부분배열의 가능한 가장 작은 길이를 찾는 문제,Easy
+A122,Rotate String,leet,https://leetcode.com/problems/rotate-string/,leetcode,두 개의 문자열 s와 목표가 주어졌을 때 s에서 몇 번의 이동 후에 s가 목표가 될 수 있는 경우에만 true를 반환하는 문제,Very Easy
+A123,1로 만들기,acmicpc,https://www.acmicpc.net/problem/1463,백준,특정한 규칙에 따라 정수를 1로 만드는 문제,Very Easy
+A124,소인수분해,acmicpc,https://www.acmicpc.net/problem/11653,백준,정수가 주어졌을 때 소인수분해하는 과정을 출력하는 문제,Very Easy
+A125,로프,acmicpc,https://www.acmicpc.net/problem/2217,백준,"각 로프들이 견딜 수 있는 중량이 주어졌을 때, 로프들을 이용하여 들어올릴 수 있는 물체의 최대 중량을 구해내는 문제",Easy
+A126,한수,acmicpc,https://www.acmicpc.net/problem/1065,백준,각 자리가 등차수열을 이루는 수인 한수의 개수를 출력하는 문제,Very Easy
+A127,최소공배수,acmicpc,https://www.acmicpc.net/problem/1934,백준,두 수의 최소공배수를 구하는 문제,Very Easy
+A128,균형잡힌 세상,acmicpc,https://www.acmicpc.net/problem/4949,백준,괄호 등 여러 조건에 따라 문자열이 균형을 이루는지 판단하는 문제,Easy
+A129,"1, 2, 3 더하기",acmicpc,https://www.acmicpc.net/problem/9095,백준,"정수가 주어졌을 때, 해당 정수를 1, 2, 3으로 표현하는 문제",Easy
+A130,제로,acmicpc,https://www.acmicpc.net/problem/10773,백준,주어진 규칙(0이면 직전의 수를 지운다)에 따른 정수들의 합을 구하는 문제,Very Easy
+A131,통계학,acmicpc,https://www.acmicpc.net/problem/2108,백준,"주어진 정수들의 산술평균, 중앙값, 최빈값, 범위를 구하는 문제",Easy
+A132,터렛,acmicpc,https://www.acmicpc.net/problem/1002,백준,"좌표 두 개가 주어졌을 때, 해당 좌표에 따라 있을 수 있는 위치의 수를 구하는 문제",Easy
+A133,Capitalize the Title,leet,https://leetcode.com/problems/capitalize-the-title/solutions/,leetcode,주어진 규칙에 따라 각 단어의 문자열을 대문자로 변경하는 문제,Easy
+A134,Reverse Prefix of Word,leet,https://leetcode.com/problems/reverse-prefix-of-word/,leetcode,prefix 처음 나타나는 인덱스에서 끝나는 단어를 반대로 변환하는 문제,Easy
+A135,베스트셀러,acmicpc,https://www.acmicpc.net/problem/1302,백준,제일 많이 입력받은 책의 제목을 출력하는 문제,Very Easy
+A136,문서 검색,acmicpc,https://www.acmicpc.net/problem/1543,백준,문자열 내에서 특정 단어가 몇 번 나왔는지 구하는 문제.,Easy
+A137,K번째 수,acmicpc,https://www.acmicpc.net/problem/1300,백준,2차원 배열을 1차원배열로 변환하여 배열안의 값을 구하는 문제.,Easy
+A138,프린터 큐,acmicpc,https://www.acmicpc.net/problem/1966,백준,가중치를 고려한 Queue의 출력 순서를 구하는 문제;,Easy
+A139,뒤집기,acmicpc,https://www.acmicpc.net/problem/1439,백준,"0과 1로만 이루어진 문자열 S를 가지고 있다. 이 문자열 S에 있는 모든 숫자를 전부 같게 만들려고 한다. 할 수 있는 행동은 S에서 연속된 하나 이상의 숫자를 잡고 모두 뒤집는 것이다. 뒤집는 것은 1을 0으로, 0을 1로 바꾸는 것을 의미한다.",Easy
+A140,폰켓몬,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/1845,programmers,"당신은 최대한 다양한 종류의 폰켓몬을 가지길 원하기 때문에, 최대한 많은 종류의 폰켓몬을 포함해서 N/2마리를 선택하려 합니다. 
+N마리 폰켓몬의 종류 번호가 담긴 배열 nums가 매개변수로 주어질 때, N/2마리의 폰켓몬을 선택하는 방법 중, 가장 많은 종류의 폰켓몬을 선택하는 방법을 찾아, 그때의 폰켓몬 종류 번호의 개수를 return 하도록 solution 함수를 완성해주세요.",Easy
+A141,전화번호목록,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42577,programmers,"전화번호부에 적힌 전화번호를 담은 배열 phone_book 이 solution 함수의 매개변수로 주어질 때, 
+어떤 번호가 다른 번호의 접두어인 경우가 있으면 false를 그렇지 않으면 true를 return 하도록 solution 함수를 작성해주세요.",Easy
+A142,같은 숫자는 싫어,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/12906,programmers,배열 arr에서 연속적으로 나타나는 숫자는 제거하고 남은 수들을 return 하는 solution 함수를 완성해 주세요.,Easy
+A143,올바른 괄호,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/12909,programmers,"(' 또는 ')' 로만 이루어진 문자열 s가 주어졌을 때, 문자열 s가 올바른 괄호이면 true를 return 하고, 올바르지 않은 괄호이면 false를 return 하는 solution 함수를 완성해 주세요.",Easy
+A144,모음사전,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/84512,programmers,"단어 하나 word가 매개변수로 주어질 때, 이 단어가 사전에서 몇 번째 단어인지 return 하도록 solution 함수를 완성해주세요.",Easy
+A145,부족한 금액 계산하기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/82612,programmers,"놀이기구를 count번 타게 되면 현재 자신이 가지고 있는 금액에서 얼마가 모자라는지를 return 하도록 solution 함수를 완성하세요. 단, 금액이 부족하지 않으면 0을 return 하세요.",Very Easy
+A146,최솟값 만들기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/12941,programmers,"배열 A, B가 주어질 때 최종적으로 누적된 최솟값을 return 하는 solution 함수를 완성해 주세요.",Easy
+A147,행렬의 덧셈,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/12950,programmers,"행렬의 덧셈은 행과 열의 크기가 같은 두 행렬의 같은 행, 같은 열의 값을 서로 더한 결과가 됩니다. 2개의 행렬 arr1과 arr2를 입력받아, 행렬 덧셈의 결과를 반환하는 함수, solution을 완성해주세요.",Easy
+A148,단어의 개수,acmicpc,https://www.acmicpc.net/problem/1152,백준,영어 대소문자와 공백으로 이루어진 문자열이 주어진다. 이 문자열에는 몇 개의 단어가 있을지 구하는 문제,Easy
+A149,덩치,acmicpc,https://www.acmicpc.net/problem/7568,백준,학생 N명의 몸무게와 키가 담긴 입력을 읽어서 각 사람의 덩치 등수를 계산하여 출력,Easy
+A150,연속합,acmicpc,https://www.acmicpc.net/problem/1912,백준,"n개의 정수로 이루어진 임의의 수열이 주어진다. 우리는 이 중 연속된 몇 개의 수를 선택해서 구할 수 있는 합 중 가장 큰 합을 구하려고 한다. 단, 수는 한 개 이상 선택해야 한다.",Easy
+A151,정수 삼각형,acmicpc,https://www.acmicpc.net/problem/1932,백준,"맨 위층 7부터 시작해서 아래에 있는 수 중 하나를 선택하여 아래층으로 내려올 때, 이제까지 선택된 수의 합이 최대가 되는 경로를 구하는 프로그램을 작성",Easy
+A152,계단 오르기,acmicpc,https://www.acmicpc.net/problem/2579,백준,각 계단에 쓰여 있는 점수가 주어질 때 이 게임에서 얻을 수 있는 총 점수의 최댓값을 구하는 프로그램을 작성하시오.,Easy
+A153,ATM,acmicpc,https://www.acmicpc.net/problem/11399,백준,"줄을 서 있는 사람의 수 N과 각 사람이 돈을 인출하는데 걸리는 시간 Pi가 주어졌을 때, 각 사람이 돈을 인출하는데 필요한 시간의 합의 최솟값을 구하는 프로그램을 작성하시오.",Easy
+A154,주유소,acmicpc,https://www.acmicpc.net/problem/13305,백준,"각 도시에 있는 주유소의 기름 가격과, 각 도시를 연결하는 도로의 길이를 입력으로 받아 제일 왼쪽 도시에서 제일 오른쪽 도시로 이동하는 최소의 비용을 계산하는 프로그램을 작성하시오.",Easy
+A155,랜선 자르기,acmicpc,https://www.acmicpc.net/problem/1654,백준,이때 만들 수 있는 최대 랜선의 길이를 구하는 프로그램을 작성하시오.,Easy
+A156,나무자르기,acmicpc,https://www.acmicpc.net/problem/2805,백준,"상근이는 환경에 매우 관심이 많기 때문에, 나무를 필요한 만큼만 집으로 가져가려고 한다. 이때, 적어도 M미터의 나무를 집에 가져가기 위해서 절단기에 설정할 수 있는 높이의 최댓값을 구하는 프로그램을 작성하시오.",Easy
+A157,공유기,acmicpc,https://www.acmicpc.net/problem/2110,백준,"C개의 공유기를 N개의 집에 적당히 설치해서, 가장 인접한 두 공유기 사이의 거리를 최대로 하는 프로그램을 작성하시오.",Easy
+A158,달리기 경주,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/178871?language=python3,programmers,"얀에서는 매년 달리기 경주가 열립니다. 해설진들은 선수들이 자기 바로 앞의 선수를 추월할 때 추월한 선수의 이름을 부릅니다. 예를 들어 1등부터 3등까지 ""mumu"", ""soe"", ""poe"" 선수들이 순서대로 달리고 있을 때, 해설진이 ""soe""선수를 불렀다면 2등인 ""soe"" 선수가 1등인 ""mumu"" 선수를 추월했다는 것입니다. 즉 ""soe"" 선수가 1등, ""mumu"" 선수가 2등으로 바뀝니다.
+
+선수들의 이름이 1등부터 현재 등수 순서대로 담긴 문자열 배열 players와 해설진이 부른 이름을 담은 문자열 배열 callings가 매개변수로 주어질 때, 경주가 끝났을 때 선수들의 이름을 1등부터 등수 순서대로 배열에 담아 return 하는 solution 함수를 완성해주세요.",Easy
+A159,바탕화면 정리,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/161990,programmers,"코딩테스트를 준비하는 머쓱이는 프로그래머스에서 문제를 풀고 나중에 다시 코드를 보면서 공부하려고 작성한 코드를 컴퓨터 바탕화면에 아무 위치에나 저장해 둡니다. 저장한 코드가 많아지면서 머쓱이는 본인의 컴퓨터 바탕화면이 너무 지저분하다고 생각했습니다. 프로그래머스에서 작성했던 코드는 그 문제에 가서 다시 볼 수 있기 때문에 저장해 둔 파일들을 전부 삭제하기로 했습니다.
+
+컴퓨터 바탕화면은 각 칸이 정사각형인 격자판입니다. 이때 컴퓨터 바탕화면의 상태를 나타낸 문자열 배열 wallpaper가 주어집니다. 파일들은 바탕화면의 격자칸에 위치하고 바탕화면의 격자점들은 바탕화면의 가장 왼쪽 위를 (0, 0)으로 시작해 (세로 좌표, 가로 좌표)로 표현합니다. 빈칸은 ""."", 파일이 있는 칸은 ""#""의 값을 가집니다. 드래그를 하면 파일들을 선택할 수 있고, 선택된 파일들을 삭제할 수 있습니다. 머쓱이는 최소한의 이동거리를 갖는 한 번의 드래그로 모든 파일을 선택해서 한 번에 지우려고 하며 드래그로 파일들을 선택하는 방법은 다음과 같습니다.",Easy
+A160,덧칠하기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/161989,programmers,"어느 학교에 페인트가 칠해진 길이가 n미터인 벽이 있습니다. 벽에 동아리 · 학회 홍보나 회사 채용 공고 포스터 등을 게시하기 위해 테이프로 붙였다가 철거할 때 떼는 일이 많고 그 과정에서 페인트가 벗겨지곤 합니다. 페인트가 벗겨진 벽이 보기 흉해져 학교는 벽에 페인트를 덧칠하기로 했습니다.
+
+넓은 벽 전체에 페인트를 새로 칠하는 대신, 구역을 나누어 일부만 페인트를 새로 칠 함으로써 예산을 아끼려 합니다. 이를 위해 벽을 1미터 길이의 구역 n개로 나누고, 각 구역에 왼쪽부터 순서대로 1번부터 n번까지 번호를 붙였습니다. 그리고 페인트를 다시 칠해야 할 구역들을 정했습니다.
+
+벽에 페인트를 칠하는 롤러의 길이는 m미터이고, 롤러로 벽에 페인트를 한 번 칠하는 규칙은 다음과 같습니다.",Easy
+A161,대충만든 자판,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/160586,programmers,"휴대폰의 자판은 컴퓨터 키보드 자판과는 다르게 하나의 키에 여러 개의 문자가 할당될 수 있습니다. 키 하나에 여러 문자가 할당된 경우, 동일한 키를 연속해서 빠르게 누르면 할당된 순서대로 문자가 바뀝니다.
+
+예를 들어, 1번 키에 ""A"", ""B"", ""C"" 순서대로 문자가 할당되어 있다면 1번 키를 한 번 누르면 ""A"", 두 번 누르면 ""B"", 세 번 누르면 ""C""가 되는 식입니다.
+
+같은 규칙을 적용해 아무렇게나 만든 휴대폰 자판이 있습니다. 이 휴대폰 자판은 키의 개수가 1개부터 최대 100개까지 있을 수 있으며, 특정 키를 눌렀을 때 입력되는 문자들도 무작위로 배열되어 있습니다. 또, 같은 문자가 자판 전체에 여러 번 할당된 경우도 있고, 키 하나에 같은 문자가 여러 번 할당된 경우도 있습니다. 심지어 아예 할당되지 않은 경우도 있습니다. 따라서 몇몇 문자열은 작성할 수 없을 수도 있습니다.",Very Easy
+A162,카드 뭉치,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/159994,programmers,"코니는 영어 단어가 적힌 카드 뭉치 두 개를 선물로 받았습니다. 코니는 다음과 같은 규칙으로 카드에 적힌 단어들을 사용해 원하는 순서의 단어 배열을 만들 수 있는지 알고 싶습니다.
+
+원하는 카드 뭉치에서 카드를 순서대로 한 장씩 사용합니다.
+한 번 사용한 카드는 다시 사용할 수 없습니다.
+카드를 사용하지 않고 다음 카드로 넘어갈 수 없습니다.
+기존에 주어진 카드 뭉치의 단어 순서는 바꿀 수 없습니다.
+예를 들어 첫 번째 카드 뭉치에 순서대로 [""i"", ""drink"", ""water""], 두 번째 카드 뭉치에 순서대로 [""want"", ""to""]가 적혀있을 때 [""i"", ""want"", ""to"", ""drink"", ""water""] 순서의 단어 배열을 만들려고 한다면 첫 번째 카드 뭉치에서 ""i""를 사용한 후 두 번째 카드 뭉치에서 ""want""와 ""to""를 사용하고 첫 번째 카드뭉치에 ""drink""와 ""water""를 차례대로 사용하면 원하는 순서의 단어 배열을 만들 수 있습니다.
+
+문자열로 이루어진 배열 cards1, cards2와 원하는 단어 배열 goal이 매개변수로 주어질 때, cards1과 cards2에 적힌 단어들로 goal를 만들 있다면 ""Yes""를, 만들 수 없다면 ""No""를 return하는 solution 함수를 완성해주세요.",Easy
+A163,개인정보 수집 유효기간,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/150370,programmers,"고객의 약관 동의를 얻어서 수집된 1~n번으로 분류되는 개인정보 n개가 있습니다. 약관 종류는 여러 가지 있으며 각 약관마다 개인정보 보관 유효기간이 정해져 있습니다. 당신은 각 개인정보가 어떤 약관으로 수집됐는지 알고 있습니다. 수집된 개인정보는 유효기간 전까지만 보관 가능하며, 유효기간이 지났다면 반드시 파기해야 합니다.
+
+예를 들어, A라는 약관의 유효기간이 12 달이고, 2021년 1월 5일에 수집된 개인정보가 A약관으로 수집되었다면 해당 개인정보는 2022년 1월 4일까지 보관 가능하며 2022년 1월 5일부터 파기해야 할 개인정보입니다.
+당신은 오늘 날짜로 파기해야 할 개인정보 번호들을 구하려 합니다.",Very Easy
+A164,가장 가까운 글자,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/142086,programmers,"문자열 s가 주어졌을 때, s의 각 위치마다 자신보다 앞에 나왔으면서, 자신과 가장 가까운 곳에 있는 같은 글자가 어디 있는지 알고 싶습니다.
+예를 들어, s=""banana""라고 할 때,  각 글자들을 왼쪽부터 오른쪽으로 읽어 나가면서 다음과 같이 진행할 수 있습니다.
+
+b는 처음 나왔기 때문에 자신의 앞에 같은 글자가 없습니다. 이는 -1로 표현합니다.
+a는 처음 나왔기 때문에 자신의 앞에 같은 글자가 없습니다. 이는 -1로 표현합니다.
+n은 처음 나왔기 때문에 자신의 앞에 같은 글자가 없습니다. 이는 -1로 표현합니다.
+a는 자신보다 두 칸 앞에 a가 있습니다. 이는 2로 표현합니다.
+n도 자신보다 두 칸 앞에 n이 있습니다. 이는 2로 표현합니다.
+a는 자신보다 두 칸, 네 칸 앞에 a가 있습니다. 이 중 가까운 것은 두 칸 앞이고, 이는 2로 표현합니다.
+따라서 최종 결과물은 [-1, -1, -1, 2, 2, 2]가 됩니다.
+
+문자열 s이 주어질 때, 위와 같이 정의된 연산을 수행하는 함수 solution을 완성해주세요.",Very Easy
+A165,기삭단원의 무기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/136798,programmers,"숫자나라 기사단의 각 기사에게는 1번부터 number까지 번호가 지정되어 있습니다. 기사들은 무기점에서 무기를 구매하려고 합니다.
+
+각 기사는 자신의 기사 번호의 약수 개수에 해당하는 공격력을 가진 무기를 구매하려 합니다. 단, 이웃나라와의 협약에 의해 공격력의 제한수치를 정하고, 제한수치보다 큰 공격력을 가진 무기를 구매해야 하는 기사는 협약기관에서 정한 공격력을 가지는 무기를 구매해야 합니다.
+
+예를 들어, 15번으로 지정된 기사단원은 15의 약수가 1, 3, 5, 15로 4개 이므로, 공격력이 4인 무기를 구매합니다. 만약, 이웃나라와의 협약으로 정해진 공격력의 제한수치가 3이고 제한수치를 초과한 기사가 사용할 무기의 공격력이 2라면, 15번으로 지정된 기사단원은 무기점에서 공격력이 2인 무기를 구매합니다. 무기를 만들 때, 무기의 공격력 1당 1kg의 철이 필요합니다. 그래서 무기점에서 무기를 모두 만들기 위해 필요한 철의 무게를 미리 계산하려 합니다.
+
+기사단원의 수를 나타내는 정수 number와 이웃나라와 협약으로 정해진 공격력의 제한수치를 나타내는 정수 limit와 제한수치를 초과한 기사가 사용할 무기의 공격력을 나타내는 정수 power가 주어졌을 때, 무기점의 주인이 무기를 모두 만들기 위해 필요한 철의 무게를 return 하는 solution 함수를 완성하시오.",Very Easy
+A166,크기가 작은 부분 문자열,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/147355,programmers,"숫자로 이루어진 문자열 t와 p가 주어질 때, t에서 p와 길이가 같은 부분문자열 중에서, 이 부분문자열이 나타내는 수가 p가 나타내는 수보다 작거나 같은 것이 나오는 횟수를 return하는 함수 solution을 완성하세요.
+
+예를 들어, t=""3141592""이고 p=""271"" 인 경우, t의 길이가 3인 부분 문자열은 314, 141, 415, 159, 592입니다. 이 문자열이 나타내는 수 중 271보다 작거나 같은 수는 141, 159 2개 입니다.",Very Easy
+A167,푸드 파이트 대회,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/134240,programmers,"수웅이는 매달 주어진 음식을 빨리 먹는 푸드 파이트 대회를 개최합니다. 이 대회에서 선수들은 1대 1로 대결하며, 매 대결마다 음식의 종류와 양이 바뀝니다. 대결은 준비된 음식들을 일렬로 배치한 뒤, 한 선수는 제일 왼쪽에 있는 음식부터 오른쪽으로, 다른 선수는 제일 오른쪽에 있는 음식부터 왼쪽으로 순서대로 먹는 방식으로 진행됩니다. 중앙에는 물을 배치하고, 물을 먼저 먹는 선수가 승리하게 됩니다.
+
+이때, 대회의 공정성을 위해 두 선수가 먹는 음식의 종류와 양이 같아야 하며, 음식을 먹는 순서도 같아야 합니다. 또한, 이번 대회부터는 칼로리가 낮은 음식을 먼저 먹을 수 있게 배치하여 선수들이 음식을 더 잘 먹을 수 있게 하려고 합니다. 이번 대회를 위해 수웅이는 음식을 주문했는데, 대회의 조건을 고려하지 않고 음식을 주문하여 몇 개의 음식은 대회에 사용하지 못하게 되었습니다.
+
+예를 들어, 3가지의 음식이 준비되어 있으며, 칼로리가 적은 순서대로 1번 음식을 3개, 2번 음식을 4개, 3번 음식을 6개 준비했으며, 물을 편의상 0번 음식이라고 칭한다면, 두 선수는 1번 음식 1개, 2번 음식 2개, 3번 음식 3개씩을 먹게 되므로 음식의 배치는 ""1223330333221""이 됩니다. 따라서 1번 음식 1개는 대회에 사용하지 못합니다.
+
+수웅이가 준비한 음식의 양을 칼로리가 적은 순서대로 나타내는 정수 배열 food가 주어졌을 때, 대회를 위한 음식의 배치를 나타내는 문자열을 return 하는 solution 함수를 완성해주세요.",Easy
+A168,과일장수,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/135808,programmers,"과일 장수가 사과 상자를 포장하고 있습니다. 사과는 상태에 따라 1점부터 k점까지의 점수로 분류하며, k점이 최상품의 사과이고 1점이 최하품의 사과입니다. 사과 한 상자의 가격은 다음과 같이 결정됩니다.
+
+한 상자에 사과를 m개씩 담아 포장합니다.
+상자에 담긴 사과 중 가장 낮은 점수가 p (1 ≤ p ≤ k)점인 경우, 사과 한 상자의 가격은 p * m 입니다.
+과일 장수가 가능한 많은 사과를 팔았을 때, 얻을 수 있는 최대 이익을 계산하고자 합니다.(사과는 상자 단위로만 판매하며, 남는 사과는 버립니다)
+
+예를 들어, k = 3, m = 4, 사과 7개의 점수가 [1, 2, 3, 1, 2, 3, 1]이라면, 다음과 같이 [2, 3, 2, 3]으로 구성된 사과 상자 1개를 만들어 판매하여 최대 이익을 얻을 수 있습니다.
+
+(최저 사과 점수) x (한 상자에 담긴 사과 개수) x (상자의 개수) = 2 x 4 x 1 = 8
+사과의 최대 점수 k, 한 상자에 들어가는 사과의 수 m, 사과들의 점수 score가 주어졌을 때, 과일 장수가 얻을 수 있는 최대 이익을 return하는 solution 함수를 완성해주세요.",Easy
+A169,햄버거 만들기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/133502,programmers,"햄버거 가게에서 일을 하는 상수는 햄버거를 포장하는 일을 합니다. 함께 일을 하는 다른 직원들이 햄버거에 들어갈 재료를 조리해 주면 조리된 순서대로 상수의 앞에 아래서부터 위로 쌓이게 되고, 상수는 순서에 맞게 쌓여서 완성된 햄버거를 따로 옮겨 포장을 하게 됩니다. 상수가 일하는 가게는 정해진 순서(아래서부터, 빵 – 야채 – 고기 - 빵)로 쌓인 햄버거만 포장을 합니다. 상수는 손이 굉장히 빠르기 때문에 상수가 포장하는 동안 속 재료가 추가적으로 들어오는 일은 없으며, 재료의 높이는 무시하여 재료가 높이 쌓여서 일이 힘들어지는 경우는 없습니다.
+
+예를 들어, 상수의 앞에 쌓이는 재료의 순서가 [야채, 빵, 빵, 야채, 고기, 빵, 야채, 고기, 빵]일 때, 상수는 여섯 번째 재료가 쌓였을 때, 세 번째 재료부터 여섯 번째 재료를 이용하여 햄버거를 포장하고, 아홉 번째 재료가 쌓였을 때, 두 번째 재료와 일곱 번째 재료부터 아홉 번째 재료를 이용하여 햄버거를 포장합니다. 즉, 2개의 햄버거를 포장하게 됩니다.
+
+상수에게 전해지는 재료의 정보를 나타내는 정수 배열 ingredient가 주어졌을 때, 상수가 포장하는 햄버거의 개수를 return 하도록 solution 함수를 완성하시오.",Easy
+A171,콜라문제,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/132267,programmers,"오래전 유행했던 콜라 문제가 있습니다. 콜라 문제의 지문은 다음과 같습니다.
+
+정답은 아무에게도 말하지 마세요.
+
+콜라 빈 병 2개를 가져다주면 콜라 1병을 주는 마트가 있다. 빈 병 20개를 가져다주면 몇 병을 받을 수 있는가?
+
+단, 보유 중인 빈 병이 2개 미만이면, 콜라를 받을 수 없다.
+
+문제를 풀던 상빈이는 콜라 문제의 완벽한 해답을 찾았습니다. 상빈이가 푼 방법은 아래 그림과 같습니다. 우선 콜라 빈 병 20병을 가져가서 10병을 받습니다. 받은 10병을 모두 마신 뒤, 가져가서 5병을 받습니다. 5병 중 4병을 모두 마신 뒤 가져가서 2병을 받고, 또 2병을 모두 마신 뒤 가져가서 1병을 받습니다. 받은 1병과 5병을 받았을 때 남은 1병을 모두 마신 뒤 가져가면 1병을 또 받을 수 있습니다. 이 경우 상빈이는 총 10 + 5 + 2 + 1 + 1 = 19병의 콜라를 받을 수 있습니다.",Easy
+A172,삼총사,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/131705,programmers,"한국중학교에 다니는 학생들은 각자 정수 번호를 갖고 있습니다. 이 학교 학생 3명의 정수 번호를 더했을 때 0이 되면 3명의 학생은 삼총사라고 합니다. 예를 들어, 5명의 학생이 있고, 각각의 정수 번호가 순서대로 -2, 3, 0, 2, -5일 때, 첫 번째, 세 번째, 네 번째 학생의 정수 번호를 더하면 0이므로 세 학생은 삼총사입니다. 또한, 두 번째, 네 번째, 다섯 번째 학생의 정수 번호를 더해도 0이므로 세 학생도 삼총사입니다. 따라서 이 경우 한국중학교에서는 두 가지 방법으로 삼총사를 만들 수 있습니다.
+
+한국중학교 학생들의 번호를 나타내는 정수 배열 number가 매개변수로 주어질 때, 학생들 중 삼총사를 만들 수 있는 방법의 수를 return 하도록 solution 함수를 완성하세요.
+",Very Easy
+A173,없는 숫자 더하기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/86051,programmers,0부터 9까지의 숫자 중 일부가 들어있는 정수 배열 numbers가 매개변수로 주어집니다. numbers에서 찾을 수 없는 0부터 9까지의 숫자를 모두 찾아 더한 수를 return 하도록 solution 함수를 완성해주세요.,Easy
+A174,명예의 전당(1),programmers,https://school.programmers.co.kr/learn/courses/30/lessons/138477,programmers,"""명예의 전당""이라는 TV 프로그램에서는 매일 1명의 가수가 노래를 부르고, 시청자들의 문자 투표수로 가수에게 점수를 부여합니다. 매일 출연한 가수의 점수가 지금까지 출연 가수들의 점수 중 상위 k번째 이내이면 해당 가수의 점수를 명예의 전당이라는 목록에 올려 기념합니다. 즉 프로그램 시작 이후 초기에 k일까지는 모든 출연 가수의 점수가 명예의 전당에 오르게 됩니다. k일 다음부터는 출연 가수의 점수가 기존의 명예의 전당 목록의 k번째 순위의 가수 점수보다 더 높으면, 출연 가수의 점수가 명예의 전당에 오르게 되고 기존의 k번째 순위의 점수는 명예의 전당에서 내려오게 됩니다.
+
+이 프로그램에서는 매일 ""명예의 전당""의 최하위 점수를 발표합니다. 예를 들어, k = 3이고, 7일 동안 진행된 가수의 점수가 [10, 100, 20, 150, 1, 100, 200]이라면, 명예의 전당에서 발표된 점수는 아래의 그림과 같이 [10, 10, 10, 20, 20, 100, 100]입니다.",Very Easy
+A175,옹알이(2),programmers,https://school.programmers.co.kr/learn/courses/30/lessons/133499,programmers,"머쓱이는 태어난 지 11개월 된 조카를 돌보고 있습니다. 조카는 아직 ""aya"", ""ye"", ""woo"", ""ma"" 네 가지 발음과 네 가지 발음을 조합해서 만들 수 있는 발음밖에 하지 못하고 연속해서 같은 발음을 하는 것을 어려워합니다. 문자열 배열 babbling이 매개변수로 주어질 때, 머쓱이의 조카가 발음할 수 있는 단어의 개수를 return하도록 solution 함수를 완성해주세요.",Very Easy
+A176,나머지가 1이 되는 숫자 구하기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/87389,programmers,자연수 n이 매개변수로 주어집니다. n을 x로 나눈 나머지가 1이 되도록 하는 가장 작은 자연수 x를 return 하도록 solution 함수를 완성해주세요. 답이 항상 존재함은 증명될 수 있습니다.,Very Easy
+A177,최소직사각형,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/86491,programmers,"명함 지갑을 만드는 회사에서 지갑의 크기를 정하려고 합니다. 다양한 모양과 크기의 명함들을 모두 수납할 수 있으면서, 작아서 들고 다니기 편한 지갑을 만들어야 합니다. 이러한 요건을 만족하는 지갑을 만들기 위해 디자인팀은 모든 명함의 가로 길이와 세로 길이를 조사했습니다.
+
+아래 표는 4가지 명함의 가로 길이와 세로 길이를 나타냅니다.
+
+명함 번호	가로 길이	세로 길이
+1	60	50
+2	30	70
+3	60	30
+4	80	40
+가장 긴 가로 길이와 세로 길이가 각각 80, 70이기 때문에 80(가로) x 70(세로) 크기의 지갑을 만들면 모든 명함들을 수납할 수 있습니다. 하지만 2번 명함을 가로로 눕혀 수납한다면 80(가로) x 50(세로) 크기의 지갑으로 모든 명함들을 수납할 수 있습니다. 이때의 지갑 크기는 4000(=80 x 50)입니다.
+
+모든 명함의 가로 길이와 세로 길이를 나타내는 2차원 배열 sizes가 매개변수로 주어집니다. 모든 명함을 수납할 수 있는 가장 작은 지갑을 만들 때, 지갑의 크기를 return 하도록 solution 함수를 완성해주세요.",Easy
+A178,나는야 포켓몬 마스터 이다솜,acmicpc,https://www.acmicpc.net/problem/1620,백준,"첫째 줄에는 도감에 수록되어 있는 포켓몬의 개수 N이랑 내가 맞춰야 하는 문제의 개수 M이 주어져. N과 M은 1보다 크거나 같고, 100,000보다 작거나 같은 자연수인데, 자연수가 뭔지는 알지? 모르면 물어봐도 괜찮아. 나는 언제든지 질문에 답해줄 준비가 되어있어.
+
+둘째 줄부터 N개의 줄에 포켓몬의 번호가 1번인 포켓몬부터 N번에 해당하는 포켓몬까지 한 줄에 하나씩 입력으로 들어와. 포켓몬의 이름은 모두 영어로만 이루어져있고, 또, 음... 첫 글자만 대문자이고, 나머지 문자는 소문자로만 이루어져 있어. 아참! 일부 포켓몬은 마지막 문자만 대문자일 수도 있어. 포켓몬 이름의 최대 길이는 20, 최소 길이는 2야. 그 다음 줄부터 총 M개의 줄에 내가 맞춰야하는 문제가 입력으로 들어와. 문제가 알파벳으로만 들어오면 포켓몬 번호를 말해야 하고, 숫자로만 들어오면, 포켓몬 번호에 해당하는 문자를 출력해야해. 입력으로 들어오는 숫자는 반드시 1보다 크거나 같고, N보다 작거나 같고, 입력으로 들어오는 문자는 반드시 도감에 있는 포켓몬의 이름만 주어져. 그럼 화이팅!!!",Easy
+A179,1998년생인 내가 태국에서는 2541년생?!,acmicpc,https://www.acmicpc.net/problem/18108,백준,"ICPC Bangkok Regional에 참가하기 위해 수완나품 국제공항에 막 도착한 팀 레드시프트 일행은 눈을 믿을 수 없었다. 공항의 대형 스크린에 올해가 2562년이라고 적혀 있던 것이었다.
+
+불교 국가인 태국은 불멸기원(佛滅紀元), 즉 석가모니가 열반한 해를 기준으로 연도를 세는 불기를 사용한다. 반면, 우리나라는 서기 연도를 사용하고 있다. 불기 연도가 주어질 때 이를 서기 연도로 바꿔 주는 프로그램을 작성하시오.",Very Easy
+A180,나머지,acmicpc,https://www.acmicpc.net/problem/10430,백준,"(A+B)%C는 ((A%C) + (B%C))%C 와 같을까?
+
+(A×B)%C는 ((A%C) × (B%C))%C 와 같을까?
+
+세 수 A, B, C가 주어졌을 때, 위의 네 가지 값을 구하는 프로그램을 작성하시오.",Very Easy
+A181,곱셈,acmicpc,https://www.acmicpc.net/problem/2588,백준,곱셈 계산 중 각 과정에서의 나머지 값을 출력하는 문제,Very Easy
+A182,꼬마 정민,acmicpc,https://www.acmicpc.net/problem/11382,백준,"꼬마 정민이는 이제 A + B 정도는 쉽게 계산할 수 있다. 이제 A + B + C를 계산할 차례이다! 첫 번째 줄에 A, B, C (1 ≤ A, B, C ≤ 1012)이 공백을 사이에 두고 주어진다.",Very Easy
+A183,고양이,acmicpc,https://www.acmicpc.net/problem/10171,백준,"아래 예제와 같이 고양이를 출력하시오.
+
+",Very Easy
+A184,개,acmicpc,https://www.acmicpc.net/problem/10172,백준,"아래 예제와 같이 개를 출력하시오.
+
+",Very Easy
+A185,두 수 비교하기,acmicpc,https://www.acmicpc.net/problem/1330,백준,"두 정수 A와 B가 주어졌을 때, A와 B를 비교하는 프로그램을 작성하시오. 첫째 줄에 A와 B가 주어진다. A와 B는 공백 한 칸으로 구분되어져 있다.",Very Easy
+A186,시험 성적,acmicpc,https://www.acmicpc.net/problem/9498,백준,"시험 점수를 입력받아 90 ~ 100점은 A, 80 ~ 89점은 B, 70 ~ 79점은 C, 60 ~ 69점은 D, 나머지 점수는 F를 출력하는 프로그램을 작성하시오.",Very Easy
+A187,윤년,acmicpc,https://www.acmicpc.net/problem/2753,백준,"연도가 주어졌을 때, 윤년이면 1, 아니면 0을 출력하는 프로그램을 작성하시오.
+
+윤년은 연도가 4의 배수이면서, 100의 배수가 아닐 때 또는 400의 배수일 때이다.
+
+예를 들어, 2012년은 4의 배수이면서 100의 배수가 아니라서 윤년이다. 1900년은 100의 배수이고 400의 배수는 아니기 때문에 윤년이 아니다. 하지만, 2000년은 400의 배수이기 때문에 윤년이다.",Very Easy
+A188,사분면 고르기,acmicpc,https://www.acmicpc.net/problem/14681,백준,"점의 좌표를 입력받아 그 점이 어느 사분면에 속하는지 알아내는 프로그램을 작성하시오. 단, x좌표와 y좌표는 모두 양수나 음수라고 가정한다.",Very Easy
+A189,알람 시계,acmicpc,https://www.acmicpc.net/problem/2884,백준,"현재 상근이가 설정한 알람 시각이 주어졌을 때, 창영이의 방법을 사용한다면, 이를 언제로 고쳐야 하는지 구하는 프로그램을 작성하시오.",Very Easy
+A190,주사위 세개,acmicpc,https://www.acmicpc.net/problem/2480,백준,"3개 주사위의 나온 눈이 주어질 때, 상금을 계산하는 프로그램을 작성 하시오.
+
+",Very Easy
+A191,A+B - 3,acmicpc,https://www.acmicpc.net/problem/10950,백준,"두 정수 A와 B를 입력받은 다음, A+B를 출력하는 프로그램을 작성하시오.
+
+",Very Easy
+A192,합,acmicpc,https://www.acmicpc.net/problem/8393,백준,"n이 주어졌을 때, 1부터 n까지 합을 구하는 프로그램을 작성하시오.
+
+",Very Easy
+A193,코딩은 체육과목 입니다,acmicpc,https://www.acmicpc.net/problem/25314,백준,혜아가 N 바이트 정수까지 저장할 수 있다고 생각해서 칠판에 쓴 정수 자료형의 이름은 무엇일까?,Very Easy
+A194,A+B - 8,acmicpc,https://www.acmicpc.net/problem/11022,백준,"두 정수 A와 B를 입력받은 다음, A+B를 출력하는 프로그램을 작성하시오.
+
+",Very Easy
+A195,별 찍기 - 1,acmicpc,https://www.acmicpc.net/problem/2438,백준,"첫째 줄에는 별 1개, 둘째 줄에는 별 2개, N번째 줄에는 별 N개를 찍는 문제
+
+",Very Easy
+A196,개수 세기,acmicpc,https://www.acmicpc.net/problem/10807,백준,"총 N개의 정수가 주어졌을 때, 정수 v가 몇 개인지 구하는 프로그램을 작성하시오.
+
+",Very Easy
+A198,파닭파닭 ,acmicpc,https://www.acmicpc.net/problem/14627,백준,"여러 개의 파 길이가 주어졌을 때, 같은 양의 파를 최대한 많은 파닭에 넣고 남은 파의 양을 구하는 프로그램",Easy
+A199,별 찍기 - 20,acmicpc,https://www.acmicpc.net/problem/10995,백준,예제를 보고 규칙을 유추한 뒤에 별을 찍어 보세요.,Easy
+A200,돌 게임 2,acmicpc,https://www.acmicpc.net/problem/9656,백준,돌 N개 중 1개 또는 3개를 가져가는 게임에서 상근이가 이기는지 구하는 문제,Easy
+A201,단어 뒤집기 2,acmicpc,https://www.acmicpc.net/problem/17413,백준,"문자열 S가 주어졌을 때, 이 문자열에서 단어만 뒤집는 문제",Easy
+A202,후위 표기식2,acmicpc,https://www.acmicpc.net/problem/1935,백준,"후위 표기식과 각 피연산자에 대응하는 값들이 주어져 있을 때, 그 식을 계산하는 문제",Easy
+A203,단어 길이 재기,acmicpc,https://www.acmicpc.net/problem/2743,백준,"알파벳으로만 이루어진 단어를 입력받아, 그 길이를 출력하는 문제",Easy
+A204,팩토리얼 0의 개수,acmicpc,https://www.acmicpc.net/problem/1676,백준,N!에서 뒤에서부터 처음 0이 아닌 숫자가 나올 때까지 0의 개수를 구하는 문제,Easy
+A205,조합 0의 개수,acmicpc,https://www.acmicpc.net/problem/2004,백준,끝자리의 개수를 출력하는 프로그램을 작성하는 문제,Easy
+A206,숨바꼭질 6,acmicpc,https://www.acmicpc.net/problem/17087,백준,모든 동생을 찾기위해 D의 값을 정하려고 한다. 가능한 D의 최댓값을 구해보는 문제,Easy
+A207,8진수 2진수,acmicpc,https://www.acmicpc.net/problem/1212,백준,"8진수가 주어졌을 때, 2진수로 변환하는 문제",Easy
+A208,골드바흐 파티션,acmicpc,https://www.acmicpc.net/problem/17103,백준,골드바흐의 추측: 2보다 큰 짝수는 두 소수의 합으로 나타내는 문제,Easy
+A209,Base Conversion,acmicpc,https://www.acmicpc.net/problem/11576,백준,입력으로 주어진 A진법으로 나타낸 수를 B진법으로 변환하여 출력하는 문제,Easy
+A210,스티커,acmicpc,https://www.acmicpc.net/problem/9465,백준,"각 테스트 케이스 마다, 2n개의 스티커 중에서 두 변을 공유하지 않는 스티커 점수의 최댓값을 출력하는 문제",Easy
+A211,가장 큰 증가하는 부분 수열,acmicpc,https://www.acmicpc.net/problem/11055,백준,첫째 줄에 수열 A의 합이 가장 큰 증가하는 부분 수열의 합을 출력하는 문제,Easy
+A212,동물원,acmicpc,https://www.acmicpc.net/problem/1309,백준,첫째 줄에 사자를 배치하는 경우의 수를 9901로 나눈 나머지를 출력하는 문제,Easy
+A213,포도주 시식,acmicpc,https://www.acmicpc.net/problem/2156,백준,첫째 줄에 최대로 마실 수 있는 포도주의 양을 출력하는 문제,Easy
+A214,Darius님 한타 안 함?,acmicpc,https://www.acmicpc.net/problem/20499,백준,다리우스의 KDA를 보고 결과를 출력하는 문제,Easy
+A215,부호,acmicpc,https://www.acmicpc.net/problem/1247,백준,"N개의 정수가 주어질때, 정수들의 합의 부호를 구하는 문제",Easy
+A216,집주소,acmicpc,https://www.acmicpc.net/problem/1284,백준,주어진 조건에 따라 계산하여 호수판의 너비를 구하는 문제,Easy
+A217,암호,acmicpc,https://www.acmicpc.net/problem/1718,백준,Vigenere cipher 방식을 사용하여 주어진 문자와 키로 암호를 구하는 문제,Easy
+A218,할로윈의 사탕 ,acmicpc,https://www.acmicpc.net/problem/10178,백준,할로윈 사탕을 아들들에게 똑같이 나누어 주는법과 나머지를 구하는 문제,Easy
+A219,TV 크기,acmicpc,https://www.acmicpc.net/problem/1297,백준,대각선 길이와 비율이 주어질때 길이를 구하는 문제,Easy
+A220,학점계산,acmicpc,https://www.acmicpc.net/problem/2754,백준,"C언어 성적이 주어졌을때, 평점은 몇 점인지 구하는 문제",Easy
+A221,홀수일까 짝수일까,acmicpc,https://www.acmicpc.net/problem/5988,백준,"정수가 주어졌을때 홀수, 짝수를 구분하는 문제",Easy
+A222,이항 계수 1,acmicpc,https://www.acmicpc.net/problem/11050,백준,"자연수 N, 정수 K가 주어졌을대 이항계수 (N, K)를 구하는 문제",Easy
+A223,재귀함수가 뭔가요?,acmicpc,https://www.acmicpc.net/problem/17478,백준,예시를 보고 재귀 횟수에 따른 응답을 출력하는 문제,Easy
+A224,오늘 날짜,acmicpc,https://www.acmicpc.net/problem/10699,백준,서울의 오늘 날짜를 출력하는 프로그램을 작성하시오,Very Easy
+A225,A/B,acmicpc,https://www.acmicpc.net/problem/1008,백준,"두 정수 A와 B를 입력받은 다음, A/B를 출력하는 프로그램을 작성하시오.",Very Easy
+A226,소수찾기,acmicpc,https://www.acmicpc.net/problem/1978,백준,주어진 수 N개 중에서 소수가 몇 개인지 찾아서 출력하는 프로그램을 작성하시오.,Very Easy
+A227,N 찍기,acmicpc,https://www.acmicpc.net/problem/2741,백준,"자연수 N이 주어졌을 때, 1부터 N까지 한 줄에 하나씩 출력하는 프로그램을 작성하시오.",Very Easy
+A228,팩토리얼,acmicpc,https://www.acmicpc.net/problem/10872,백준,"0보다 크거나 같은 정수 N이 주어진다. 이때, N!을 출력하는 프로그램을 작성하시오.",Very Easy
+A229,A+B - 5,acmicpc,https://www.acmicpc.net/problem/10952,백준,"두 정수 A와 B를 입력받은 다음, A+B를 출력하는 프로그램을 작성하시오.",Very Easy
+A230,0 = not cute / 1 = cute,acmicpc,https://www.acmicpc.net/problem/10886,백준,설문조사 결과를 통해 준희가 귀여운지 아닌지 판별한다.,Very Easy
+A231,등록,acmicpc,https://www.acmicpc.net/problem/7287,백준,자신이 백준 온라인 저지(BOJ)에서 맞은 문제의 수와 아이디를 그대로 출력하는 프로그램,Very Easy
+A232,평균,acmicpc,https://www.acmicpc.net/problem/1546,백준,평균을 구하는 문제,Very Easy
+A233,바구니 뒤집기,acmicpc,https://www.acmicpc.net/problem/10811,백준,"바구니의 순서를 어떻게 바꿀지 주어졌을 때, M번 바구니의 순서를 역순으로 만든 다음, 바구니에 적혀있는 번호를 가장 왼쪽 바구니부터 출력",Very Easy
+A234,과제 안 내신 분..?,acmicpc,https://www.acmicpc.net/problem/5597,백준,학생들 중 출석 안한 학생을 찾는 문제,Very Easy
+A235,할리갈리,acmicpc,https://www.acmicpc.net/problem/27160,백준,"《할리갈리》를 처음 해보는 한별이는 할리갈리 고수인 히나에게 이기기 위해 여러분에게 도움을 청했습니다. 한별이를 도와 펼쳐진 카드들의 목록이 주어졌을 때, 한별이가 종을 쳐야 하는지 알려주세요.",Very Easy
+A236,방 배정,acmicpc,https://www.acmicpc.net/problem/13300,백준,"한 방에 배정할 수 있는 최대 인원 수 K가 주어졌을 때, 조건에 맞게 모든 학생을 배정하기 위해 필요한 방의 최소 개수를 구하는 프로그램을 작성하시오.",Very Easy
+A237,Strfry,acmicpc,https://www.acmicpc.net/problem/11328,백준,"두 개의 문자열에 대해, 2번째 문자열이 1번째 문자열에 strfry 함수를 적용하여 얻어질 수 있는지 판단하라.",Very Easy
+A238,소수 구하기,acmicpc,https://www.acmicpc.net/problem/1929,백준,M이상 N이하의 소수를 모두 출력하는 문제이다.,Very Easy
+A239,최대공약수,acmicpc,https://www.acmicpc.net/problem/2609,백준,두 개의 자연수를 입력받아 최대 공약수와 최소 공배수를 출력하는 프로그램을 작성하시오.,Very Easy
+A240,최소공배수,acmicpc,https://www.acmicpc.net/problem/1934,백준,"두 자연수 A와 B에 대해서, A의 배수이면서 B의 배수인 자연수를 A와 B의 공배수라고 한다. 이런 공배수 중에서 가장 작은 수를 최소공배수라고 한다. 두 수 A와 B의 최소공배수를 구하는 프로그램을 작성하시오.",Very Easy
+A241,울타리 공사,acmicpc,https://www.acmicpc.net/problem/32171,백준,모든 건물을 포괄하는 직사각형 울타리의 최소 크기 구하기,Very Easy
+A242,현권이와 신기한 수열,acmicpc,https://www.acmicpc.net/problem/32172,백준,점화식의 N번째 해 구하기,Very Easy
+A243,SWAPC,acmicpc,https://www.acmicpc.net/problem/32158,백준,"가능한 P와 C의 쌍을 찾고, 위치 교환하기",Very Easy
+A244,Multiply,acmicpc,https://www.acmicpc.net/problem/22193,백준,a와 b의 곱 구하기,Very Easy
+A245,고려대는 사랑입니다,acmicpc,https://www.acmicpc.net/problem/11942,백준,특정 문자 출력하기,Very Easy
+A246,Body Mass Index,acmicpc,https://www.acmicpc.net/problem/6825,백준,"bmi를 구하고, bmi에 따른 메세지 출력하기",Very Easy
+A247,Zero ,acmicpc,https://www.acmicpc.net/problem/26552,백준,"0을 포함하지 않는 임의의 정수가 주어질 때, 해당 정수 다음으로 0을 포함하지 않는 정수 찾기. 즉, 임의의 정수보다 크면서 각 자리에 0을 포함하지 않는 가장 작은 정수 찾기",Very Easy
+A248,MP3 Songs,acmicpc,https://www.acmicpc.net/problem/7596,백준,각 테스트케이스별 플레이리스트를 정렬하여 출력하기,Very Easy
+A249,알고리즘 수업 - 선택 정렬 5,acmicpc,https://www.acmicpc.net/problem/23899,백준,선택 정렬로 배열을 오름차순 정렬하는 과정에서 특정 배열이 나타나는지 판별하기,Very Easy
+A250,A+B - 10 (제1편),acmicpc,https://www.acmicpc.net/problem/30917,백준,채점기와의 인터랙티브(상호작용)를 통해 A + B 값 찾기,Very Easy
+A251,임스의 메이플컵,acmicpc,https://www.acmicpc.net/problem/29790,백준,부합하는 조건에 따라 출제진에 대한 만족도 출력하기,Very Easy
+A252,에르다 노바와 오리진 스킬,acmicpc,https://www.acmicpc.net/problem/29791,백준,"각 스킬을 사용했을 때, 스킬의 쿨타임과 몬스터의 면역 시간을 고려하여 스킬이 유효했던 횟수 찾기",Very Easy
+A253,숫자의 합,acmicpc,https://www.acmicpc.net/problem/11720,백준,공백 없이 쓰여진 N개의 숫자의 합 구하기,Very Easy
+A254,GBus count (Small),acmicpc,https://www.acmicpc.net/problem/12184,백준,"N개의 구간이 주어질 때, 특정 지점에서 몇 개의 구간이 중첩되는지 확인하기",Very Easy
+A255,구구단표,acmicpc,https://www.acmicpc.net/problem/32710,백준,주어진 N이 구구단 표에 등장했는지 판별하기,Very Easy
+A256,CAPS,acmicpc,https://www.acmicpc.net/problem/15000,백준,주어진 메시지를 대문자로 변환하는 프로그램을 작성하기,Very Easy
+A257,피보나치 수,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/12945,programmers,"2 이상의 n이 입력되었을 때, n번째 피보나치 수를 1234567으로 나눈 나머지를 리턴하는 함수, solution을 완성해 주세요.",Very Easy
+A258,수 정렬하기 2,acmicpc,https://www.acmicpc.net/problem/2751,백준,"N개의 수가 주어졌을 때, 이를 오름차순으로 정렬하는 프로그램을 작성하시오.",Very Easy
+A259,점수 집계,acmicpc,https://www.acmicpc.net/problem/9076,백준,점수 여러개가 주어지면 가장 큰 수와 작은 수를 제외하고 합을 구하는 문제,Very Easy
+A260,대지,acmicpc,https://www.acmicpc.net/problem/9063,백준,주어진 점들이 모두 들어갈 수 있는 직사각형의 최소 넓이를 구하는 문제,Very Easy
+A261,더하기,acmicpc,https://www.acmicpc.net/problem/9085,백준,주어진 수의 합을 구하는 문제,Very Easy
+A262,ACM호텔,acmicpc,https://www.acmicpc.net/problem/10250,백준,n번째 손님에게 배정되어야 할 방 번호를 구하는 문,Very Easy
+A263,벌집,acmicpc,https://www.acmicpc.net/problem/2292,백준,수가 주어졌을 때 1번방에서 그 번호방까지 이동하는데 지나가는 방의 수를 구하는 문제,Very Easy
+A264,수 뒤집기,acmicpc,https://www.acmicpc.net/problem/3062,백준,주어진 수와 그 수를 뒤집어서 더한 값이 대칭이 되는지 구하는 문제,Very Easy
+B001,바이러스,acmicpc,https://www.acmicpc.net/problem/2606,백준,"컴퓨터의 수와 서로 연결되어 있는 정보가 주어질 때 한 컴퓨터가 바이러스에 걸렸을 경우, 바이러스에 걸리게 되는 다른 컴퓨터의 수를 구하는 문제",Easy
+B002,Employee Importance,leet,https://leetcode.com/problems/employee-importance/,leetcode,"employee의 데이터구조 배열이 주어질때, employee의 id에 대해, 해당 직원과 모든 subordinate의 총 중요도 값을 반환하는 문제",Easy
+B003,Sum of Left Leaves,leet,https://leetcode.com/problems/sum-of-left-leaves/,leetcode,"이진트리의 루트가 주어질때, 왼쪽 leaves들의 합을 구하는 문제",Easy
+B004,Symmetric Tree,leet,https://leetcode.com/problems/symmetric-tree/,leetcode,"이진트리의 루트가 주어질때, 중심을 기준으로 좌우가 대칭인지 확인하는 문제",Easy
+B005,Two Sum IV - Input is a BST,leet,https://leetcode.com/problems/two-sum-iv-input-is-a-bst/,leetcode,"BST의 root와 target번호가 주어질때, BST의 합이 주어진 target과 같은 두 개의 요소가 있으면 true를 반환",Easy
+B006,DFS와 BFS,acmicpc,https://www.acmicpc.net/problem/1260,백준," 정점,간선, 탐색을 시작할 정점의 번호가 주어질때,  그래프를 DFS로 탐색한 결과와 BFS로 탐색한 결과를 출력하는 문제",Easy
+B007,Binary Search,leet,https://leetcode.com/problems/binary-search/,leetcode,정렬된 정수 배열에서 target의 index를 찾아서 출력하는 문제.,Easy
+B008,Search Insert Position,leet,https://leetcode.com/problems/search-insert-position/,leetcode,고유한 정수가 정렬되어 있는 배열에서 target의 index를 찾아 출력하는 문제. 배열에 target이 없다면 target이 있어야 할 index를 반환한다.,Easy
+B009,Balanced Binary Tree,leet,https://leetcode.com/problems/balanced-binary-tree/,leetcode,주어진 binary tree가 height-balanced인지 확인하는 문제.,Easy
+B010,Diameter of Binary Tree,leet,https://leetcode.com/problems/diameter-of-binary-tree/,leetcode,주어진 binary tree의 root에서 트리 지름의 길이(두 노드 사이의 가장 긴 경로의 길이)를 구하는 문제.,Easy
+B011,Merge Two Binary Trees,leet,https://leetcode.com/problems/merge-two-binary-trees/,leetcode,주어진 두 개의 tree의 val 값을 합치는 문제.,Easy
+B012,이진 검색 트리,acmicpc,https://www.acmicpc.net/problem/5639,백준,"이진 검색 트리를 전위 순회한 결과가 주어졌을 때, 후위 순회한 결과를 구하는 문제.",Easy
+B013,물통,acmicpc,https://www.acmicpc.net/problem/2251,백준,"첫 번째 물통(용량이 A인)이 비어 있을 때, 세 번째 물통(용량이 C인)에 담겨있을 수 있는 물의 양을 모두 구해내는 문제",Easy
+B014,섬의 개수,acmicpc,https://www.acmicpc.net/problem/4963,백준,정사각형으로 이루어져 있는 섬과 바다 지도가 주어진다. 섬의 개수를 세는 문제,Easy
+B015,점프점프,acmicpc,https://www.acmicpc.net/problem/14248,백준,"현재 위치가 주어졌을 때, 영우가 방문 가능한 돌들의 개수를 출력하는 문제",Easy
+B016,Increasing Order Search Tree,leet,https://leetcode.com/problems/increasing-order-search-tree/,leetcode,"주어진 바이너리서치 트리를 가장 왼쪽 노드가 트리의 루트가 되고, 모든 노드가 오른쪽 하위 노드만 가지도록 in-order방식으로 재정렬하는 문제,.",Easy
+B017,Invert Binary Tree,leet,https://leetcode.com/problems/invert-binary-tree/,leetcode,주어진 바이너리 트리를 반전(invert)하는 문제.,Easy
+B018,Path Sum,leet,https://leetcode.com/problems/path-sum/,leetcode,트리에 경로를 따라 모든 값을 합하면 targetSum이 되는 루트-리프 경로가 있는 경우,Easy
+B019,적록색약,acmicpc,https://www.acmicpc.net/problem/10026,백준,"R, G, B 세가지 문자로 구성된 N*N의 입력이 주어졌을 때, 적록색약(R과 G를 구분 못함)인 사람이 봤을 때와 아닌 사람이 봤을 때 구역의 수를 구하는 문제.",Easy
+B020,숫자판 점프,acmicpc,https://www.acmicpc.net/problem/2210,백준,5*5의 숫자판에서 인접한 네 방향으로 총 다섯번 이동하며 만들 수 있는 6자리 숫자의 갯수를 구하는 완전 탐색 문제.,Easy
+B021,Binary Tree Inorder Traversal,leet,https://leetcode.com/problems/binary-tree-inorder-traversal/,leetcode,이진 트리의 루트가 지정된 경우 중위 순회 (Inorder Traversal) 값을 리턴하는 함수 작성,Easy
+B022,Binary Tree Postorder Traversal,leet,https://leetcode.com/problems/binary-tree-postorder-traversal/,leetcode,이진 트리의 루트가 지정된 경우 후위 순회 (Postorder Traversal) 값을 리턴하는 함수 작성,Easy
+B023,Kth Largest Element in a Stream,leet,https://leetcode.com/problems/kth-largest-element-in-a-stream/,leetcode,주어진 stream을 정렬하여 k번째로 큰 요소를 찾는 문제,Easy
+B024,Relative Ranks,leet,https://leetcode.com/problems/relative-ranks/,leetcode,"점수가 담긴 정수배열이 주어질때, 각 점수에 따른 순위를 구하는 문제.",Easy
+B025,Delete Node in a Linked List,leet,https://leetcode.com/problems/delete-node-in-a-linked-list/,leetcode,singly-linked list에서 입력으로 주어진 노드를 삭제하는 문제 ,Easy
+B026,Merge Two Sorted Lists,leet,https://leetcode.com/problems/merge-two-sorted-lists/,leetcode,두개의 sorted linked list를 병합하여 하나의 정렬된 list로 반환하는 문제,Easy
+B027,Middle of the Linked List,leet,https://leetcode.com/problems/middle-of-the-linked-list/,leetcode,"연결 리스트의 head가 주어질때, 리스트의 중간 node의 값을 리턴하고 중간 node가 두개일 경우 그것 중 두번째 node값을 리턴하는 문제",Easy
+B028,Arranging Coins,leet,https://leetcode.com/problems/arranging-coins/,leetcode,"N개의 동전으로 i번 째 줄에 정확히 i코인이 있는 계단을 만들 때, 가능한 계단의 수를 구하는 문제. ",Easy
+B029,Array Partition I,leet,https://leetcode.com/problems/array-partition-i/,leetcode,"2n개의 원소를 가진 정수 배열이 주어졌을 때, 모든 i에 대한 min(ai, bi)의 합이 최대화되도록 (a1, b1),,,,,(an, bn)으로 그룹화하는 문제.",Easy
+B030,Maximize Sum Of Array After K Negations,leet,https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/,leetcode,"정수 배열이 주어졌을 때, 특정한 수를 주어진 k번 동안 nums[i]를 -nums[i]로 대체한다. 이렇게 했을 때 가능한 가장 큰 배열의 합계를 구하는 문제.",Easy
+B031,라디오,acmicpc,https://www.acmicpc.net/problem/3135,백준,주파수 A에서 B로 갈 때 눌러야 하는 버튼수의 최솟값을 출력하는 문제,Easy
+B032,이장님 초대,acmicpc,https://www.acmicpc.net/problem/9237,백준,각 나무가 다 자라는데 걸리는 날 수가 주어지면 며칠 후에 이장님을 초대할 수 있는지 출력한다.,Easy
+B033,전자레인지,acmicpc,https://www.acmicpc.net/problem/10162,백준,3개의 시간 조절용 버튼 A B C가 달린 전자레인지가 있다. 주어진 요리시간 T초를 맞추기 위한 최소버튼 조작 방법을 구하는 프로그램을 작성.,Easy
+B034,체육복,programmers,https://programmers.co.kr/learn/courses/30/lessons/42862,programmers,"전체 학생의 수, 체육복이 없는 학생 수의 배열, 여벌의 체육복이 있는 학생수 배열이 매개변수로 주어질 때, 체육수업을 들을 수 있는 학생의 최댓값을 구하는 함수 작성",Easy
+B035,동전 0,acmicpc,https://www.acmicpc.net/problem/11047,백준,"동전의 종류와 동전의 총합이 주어질때, 최소가 되는 동전 개수를 구하는 문제",Easy
+B036,잃어버린 괄호,acmicpc,https://www.acmicpc.net/problem/1541,백준,"양수와 +,- 연산이 주어질때 괄호를 쳐서 만들 수 있는 최소의 값을 리턴하는 문제 ",Easy
+B037,방탈출,acmicpc,https://www.acmicpc.net/problem/15729,백준,"불이 켜진것을 1, 꺼진 것을 0으로 하고 버튼의 개수가 주어질때 모두 불이 꺼진 상태에서 버튼을 눌러 쪽지와 똑같은 상태로 만드려고 할때 눌러야 하는 버튼의 최솟값을 구하는 문제",Easy
+B038,스네이크버드,acmicpc,https://www.acmicpc.net/problem/16435,백준,"과일 하나 먹을 때 길이가 1씩 늘어나고, i번째 과일 높이가 h일때 동물이 자기 길이보다 크지 않은 과일을 먹어 늘릴 수 있는 최대길이 L을 구하는 문제",Easy
+B039,추 정렬하기,acmicpc,https://www.acmicpc.net/problem/1851,백준,"주어진 추의 정수 배열을 두 추씩 뒤집어가며 오름차순 정렬하고자 할때, 정렬하는데 두 추의 무게가 필요한 에너지가 된다. 이때 정렬하는데 최소 에너지는? ",Easy
+B040,DNA 발견,acmicpc,https://www.acmicpc.net/problem/2806,백준,"A,B로만 이루어진 유전자가 있을 때, 돌연변이(다른 문자로 변하는 것. 계속해서 돌연변이를 한 다음에, A로만 된 분자로 변환)를 최소 몇 번 일으키면, 전부 A로 된 분자가 되는지 구하는 문제",Easy
+B041,Maximum 69 Number,leet,https://leetcode.com/problems/maximum-69-number/,leetcode,6과 9로만 이루어진 정수가 주어지면 이 숫자 중 한개를 6 또는 9로 바꿔서 큰 숫자를 만든다. ,Easy
+B042,Split a String in Balanced Strings,leet,https://leetcode.com/problems/split-a-string-in-balanced-strings/,leetcode,균형이 맞는 문자열의 개수를 반환하는 함수 작성,Easy
+B043,Happy Number,leet,https://leetcode.com/problems/happy-number/,leetcode,숫자 n이 주어진 조건에 맞는지 결정하는 알고리즘을 작성,Easy
+B044,Reshape the Matrix,leet,https://leetcode.com/problems/reshape-the-matrix/,leetcode,"행렬과 열과 행의 개수가 주어질때, 주어진 행렬로 새로운 형태의 행렬을 구하는 문제",Easy
+B045,Palindrome Linked List,leet,https://leetcode.com/problems/palindrome-linked-list/,leetcode,앞 뒤로 뒤집어도 똑같은 문자열이 '팰린드롬(Palindrome)이다. 주어진 linked list가 팰린드롬인지 확인하는 문제.,Easy
+B046,Flood Fill,leet,https://leetcode.com/problems/flood-fill/,leetcode,이미지 픽셀을 나타내는 2차원 배열에서 특정 위치와 값이 주어질때 4방향으로 탐색하며 시작좌표와 같은 값을 가지는 것을 새로운 값으로 바꾸어 나가는 문제.,Easy
+B047,Island Perimeter,leet,https://leetcode.com/problems/island-perimeter/,leetcode,"2차원 배열에서 값이 1인 곳을 섬, 0인 곳을 물이라고 할때 섬의 둘레를 구하는 문제.",Easy
+B048,Range Sum Query - Immutable,leet,https://leetcode.com/problems/range-sum-query-immutable/,leetcode,배열에서 주어진 두개의 인덱스 변수 구간 사이에 있는 값들의 합을 구하는 문제,Easy
+B049,트리의 부모 찾기,acmicpc,https://www.acmicpc.net/problem/11725,백준,"루트가 없는 트리가 주어질때, 각 노드의 부모를 구하는 문제. 단, 트리의 루트를 1이라고 정함.",Easy
+B050,트리의 지름,acmicpc,https://www.acmicpc.net/problem/1167,백준,트리의 지름을 구하는 문제. 단 트리의 지름은 트리에서 임의의 두점 사이 거리 중 가장 긴것,Easy
+B051,Binary Tree Paths,leet,https://leetcode.com/problems/binary-tree-paths/,leetcode,"이진트리의 루트가 주어질 때, 모든 루트에서 잎까지의 경로를 구하는 문제.",Easy
+B052,Binary Tree Tilt,leet,https://leetcode.com/problems/binary-tree-tilt/,leetcode,"이진트리의 루트가 주어질 때, 모든 트리 노드의 기울기 합을 구하는 문제",Easy
+B053,N-ary Tree Postorder Traversal,leet,https://leetcode.com/problems/n-ary-tree-postorder-traversal/,leetcode,n-ary tree 루트 배열이 주어질때 node값의 후위 순회를 배열로 리턴하는 문제,Easy
+B054,N-ary Tree Preorder Traversal,leet,https://leetcode.com/problems/n-ary-tree-preorder-traversal/,leetcode,n-ary tree 루트 배열이 주어질때 node값의 전위 순회를 배열로 리턴하는 문제,Easy
+B055,Leaf-Similar Trees,leet,https://leetcode.com/problems/leaf-similar-trees/,leetcode,"binary tree에서 왼쪽에서 오른쪽으로 leaves를 형성한다고 할때, 주어진 두개의 tree의 leaf가 유사한 경우 True를 출력하는 문제.",Easy
+B056,Sum of Root To Leaf Binary Numbers,leet,https://leetcode.com/problems/sum-of-root-to-leaf-binary-numbers/,leetcode,"1,0으로 이루어진 배열이 주어질때 모든 잎에 대해 루트로부터 해당 잎까지 가는 경로를 십진수로 변환하여 더한 합계를 구하는문제 ",Easy
+B057,Maximum Depth of N-ary Tree,leet,https://leetcode.com/problems/maximum-depth-of-n-ary-tree/,leetcode,n-ary tree가 주어질때 최대 깊이를 구하는 문제. 최대깊이는 루트로부터 가장 먼 길이에 있는 노드까지의 수,Easy
+B058,Minimum Distance Between BST Nodes,leet,https://leetcode.com/problems/minimum-distance-between-bst-nodes/,leetcode,BST의 root 배열이 주어질 때 트리에 있는 두 개의 서로 다른 노드 값 간의 최소 차이를 반환하는 문제,Easy
+B059,Average of Levels in Binary Tree,leet,https://leetcode.com/problems/average-of-levels-in-binary-tree/,leetcode,"Binary tree의 root 배열이 주어질때, 각 level의 node평균 값을 배열 형태로 반환하는 문제",Easy
+B060,Cousins in Binary Tree,leet,https://leetcode.com/problems/cousins-in-binary-tree/,leetcode,이진 트리 루트와 서로 다른 두 노드 값이 주어질때 각 트리의 node가 cousin인지 확인하는 문제. cousin은 두 node의 부모가 다르고 깊이가 같은 것을 의미한다.,Easy
+B061,Maximum Depth of Binary Tree,leet,https://leetcode.com/problems/maximum-depth-of-binary-tree/,leetcode,"이진 트리의 루트가 주어질때, 최대깊이(루트에서 가장 먼 node까지 가장 긴 경로를 따라 있는 node의 수)를 구하는 문제. ",Easy
+B062,Same Tree,leet,https://leetcode.com/problems/same-tree/,leetcode,"두개의 이진트리가 주어질때 서로 같은지 확인하는 문제. 트리가 같다는건 구조적으로 유사하고, node들의 값이 같다는 것을 의미한다",Easy
+B063,Univalued Binary Tree,leet,https://leetcode.com/problems/univalued-binary-tree/,leetcode,주어진 트리가 univalued일때 true를 반환하는 문제,Easy
+B064,두 수의 합,acmicpc,https://www.acmicpc.net/problem/3273,백준,"n개의 정수로 이루어진 배열이 주어질때, ai + aj = x (1 ≤ i < j ≤ n)을 만족하는 (ai, aj)쌍의 수를 구하는 문제",Easy
+B065,부분합,acmicpc,https://www.acmicpc.net/problem/1806,백준,"수열이 주어질때, 연속된 수들의 부분합 중에 그 합이 입력된 값 이상이 되는 것 중, 가장 짧은 것의 길이를 구하는 문제.",Easy
+B066,Reverse String,leet,https://leetcode.com/problems/reverse-string/,leetcode,"문자열이 배열로 주어질때, 앞뒤가 뒤집힌 문자배열을 반환하는 문제",Easy
+B067,Reverse Words in a String III,leet,https://leetcode.com/problems/reverse-words-in-a-string-iii/,leetcode,"문자열이 주어졌을 때, 공백과 단어의 순서를 유지하면서 단어 내 문자 순서를 역순으로 바꾸는 문제.",Easy
+B068,Is Subsequence,leet,https://leetcode.com/problems/is-subsequence/,leetcode,첫번째 문자열이 두번째 문자열의 subsequence(문자 중 일부를 삭제하여 해당문자열을 만들어내는경우) 일 경우 true 리턴하는 문제,Easy
+B069,Maximum Subarray,leet,https://leetcode.com/problems/maximum-subarray/,leetcode,정수 배열 번호가 주어지면 합이 가장 큰 연속 하위 배열(숫자 하나 이상 포함)을 찾아 합계를 반환,Easy
+B070,Min Cost Climbing Stairs,leet,https://leetcode.com/problems/min-cost-climbing-stairs/,leetcode,계단에서 i번째 단계의 비용인 정수 배열 비용이 주어질때  꼭대기에 도달 할 수 있는 최소 비용을 반환,Easy
+B071,카드 구매하기,acmicpc,https://www.acmicpc.net/problem/11052,백준,"카드 팩의 가격이 주어졌을 때, N개의 카드를 구매하기 위해 지불해야 하는 금액의 최댓값 구하기",Easy
+B072,Best Time to Buy and Sell Stock,leet,https://leetcode.com/problems/best-time-to-buy-and-sell-stock/,leetcode,"prices[i]( i번째 날에 주어진 주식의 가격인 배열 가격이 제공) 배열이 주어질때, 최대 한 번의 거래만 할 수 있을 경우, 최대 수익을 구하는 문제",Easy
+B073,멀리 뛰기,programmers,https://programmers.co.kr/learn/courses/30/lessons/12914,programmers,"멀리뛰기에 사용될 칸의 수 n이 주어질 때, 끝에 도달하는 방법이 몇 가지인지 알아내, 1234567를 나눈 나머지를 리턴",Easy
+B074,콜라츠 추측,programmers,https://programmers.co.kr/learn/courses/30/lessons/12943,programmers,"콜라츠 추측의 규칙에 따라 주어진 수를 변환할 때, 1이 될 때까지 반복해야하는 횟수를 구하는 문제.",Easy
+B075,달나라 토끼를 위한 구매대금 지불 도우미,acmicpc,https://www.acmicpc.net/problem/17212,백준,지불 금액을 입력받아 합법이 되는 동전 개수를 출력,Easy
+B076,가장 큰 감소 부분 수열,acmicpc,https://www.acmicpc.net/problem/17216,백준,"수열 A가 주어졌을 때, 그 수열의 감소 부분 수열 중에서 합이 가장 큰 것을 구하기",Easy
+B077,피보나치 수,acmicpc,https://www.acmicpc.net/problem/4150,백준,정수를 입력받아 해당 정수의 피보나치수를 출력하는 문제,Easy
+B078,Get Maximum in Generated Array,leet,https://leetcode.com/problems/get-maximum-in-generated-array/,leetcode,"정수 n이 주어질때, n+1길이의 정수배열의 최대 정수 값을 반환하는 문제.",Easy
+B079,N-th Tribonacci Number,leet,https://leetcode.com/problems/n-th-tribonacci-number/,leetcode,"정수 n이 주어질때, n의 트리보나치 값을 반환",Easy
+B080,Counting Bits,leet,https://leetcode.com/problems/counting-bits/,leetcode,"정수 n이 주어졌을 때, 길이가 n + 1인 배열 ans를 반환",Easy
+B081,Divisor Game,leet,https://leetcode.com/problems/divisor-game/,leetcode,두명이 번갈아가며  n%x ==0 인 x를 골라 n - x를 한다. 더이상 할 숫자가 없으면 진다.  앨리스가 게임에서 이긴 경우에만 true를 반환.,Easy
+B082,Climbing Stairs,leet,https://leetcode.com/problems/climbing-stairs/,leetcode,매번 1 또는 2개의 계단을 오를 수 있다. 얼마나 많은 독특한 방법으로 정상에 오를 수 있을까?,Easy
+B083,Fibonacci Number,leet,https://leetcode.com/problems/fibonacci-number/,leetcode,n이 주어지면 피보나치 수열  F(n)를 계산,Easy
+B084,Big Countries,leet,https://leetcode.com/problems/big-countries/,leetcode,"SQL 쿼리를 작성하여 주요 국가의 이름, 인구 및 지역을 출력",Easy
+B085,Combine Two Tables,leet,https://leetcode.com/problems/combine-two-tables/,leetcode,"각 사용자에 대한 주소가 있는지 여부에 관계없이 FirstName, LastName, City, State을 출력하는 SQL 쿼리 작성",Easy
+B086,Duplicate Emails,leet,https://leetcode.com/problems/duplicate-emails/,leetcode,Person이라는 테이블에서 중복 전자 메일을 모두 찾기 위한 SQL 쿼리를 작성,Easy
+B087,Rising Temperature,leet,https://leetcode.com/problems/rising-temperature//,leetcode,SQL 쿼리를 작성하여 이전 날짜(어제)보다 온도가 높은 모든 날짜의 ID를 찾기,Easy
+B088,Second Highest Salary,leet,https://leetcode.com/problems/second-highest-salary/,leetcode,Employee 테이블에서 두 번째로 높은 급여를 찾기 위한 SQL 쿼리를 작성,Easy
+B089,Classes More Than 5 Students,leet,https://leetcode.com/problems/classes-more-than-5-students/,leetcode,student와 class열이 있는 courses테이블이 있다. 5인 이상 수업을 모두 열거하는 문제,Easy
+B090,Customers Who Never Order,leet,https://leetcode.com/problems/customers-who-never-order/,leetcode,웹 사이트에 고객 테이블과 주문 테이블이라는 두 개의 테이블이 있다고 가정한다. SQL 쿼리를 작성하여 주문을 전혀 하지 않는 모든 고객을 찾는다.,Easy
+B091,Employees Earning More Than Their Managers,leet,https://leetcode.com/problems/employees-earning-more-than-their-managers/,leetcode,Employee 테이블에서 관리자보다 수입이 많은 직원을 찾는 SQL 쿼리를 작성한다.,Easy
+B092,Not Boring Movies,leet,https://leetcode.com/problems/not-boring-movies/,leetcode,"Id가 홀수번호인 것과 그것의 description이 ""boring""이 아닌 것을 찾는 SQL 쿼리를 작성한다.",Easy
+B093,Reformat Department Table,leet,https://leetcode.com/problems/reformat-department-table/,leetcode,department id 열과 revenue 열이 있도록 테이블을 다시 포맷하는 SQL 쿼리를 작성하는 문제,Easy
+B094,Swap Salary,leet,https://leetcode.com/problems/swap-salary/,leetcode,모든 'f' 및 'm' 값을 서로 바꾸는 SQL 쿼리를 작성한다.,Easy
+B095,Reverse Bits,leet,https://leetcode.com/problems/reverse-bits/,leetcode,"부호 없는 32비트가 주어졌을 때, 부호 없는 정수의 역방향 비트를 구하는 문제. ",Easy
+B096,Two Sum,leet,https://leetcode.com/problems/two-sum/,leetcode,정수 번호와 정수 대상의 배열이 지정된 경우 두 숫자의 인덱스를 반환하여 목표값까지 더하기,Easy
+B097,Design HashMap,leet,https://leetcode.com/problems/design-hashmap/,leetcode,"기본으로 제공하는 hash table 라이브러리를 사용하지 않고, HashMap을 설계하는 문제.",Easy
+B098,Find All Numbers Disappeared in an Array,leet,https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/,leetcode,"n개의 정수의 배열 번호nums[i]가 범위[1, n]에 있을 때, n개로 표시되지 않는 범위[1, n]의 모든 정수의 배열을 반환",Easy
+B099,Intersection of Two Arrays II,leet,https://leetcode.com/problems/intersection-of-two-arrays-ii/,leetcode,두개의 정수 배열이 주어질때 두개의 교집합 배열을 리턴하는 문제. 단 배열에 표시되는 횟수만큼 나타나야 함.,Easy
+B100,Contains Duplicate,leet,https://leetcode.com/problems/contains-duplicate/,leetcode,정수 배열 nums가 주어지면 값이 배열에 두 번 이상 나타나면 true를 반환하고 모든 요소가 고유하면 false를 반환,Easy
+B101,Relative Sort Array,leet,https://leetcode.com/problems/relative-sort-array/,leetcode,"arr2의 요소는 서로 다르며 arr2의 모든 요소가 arr1에 있을때, arr1에 있는 항목의 상대적 순서가 arr2와 동일하도록 arr1의 요소를 정렬",Easy
+B102,Intersection of Two Arrays,leet,https://leetcode.com/problems/intersection-of-two-arrays/,leetcode,두 개의 정수 배열 nums1과 nums2가 주어지면 이들의 교집합 배열을 반환,Easy
+B103,Largest Perimeter Triangle,leet,https://leetcode.com/problems/largest-perimeter-triangle/,leetcode,주어진 정수 배열의 세 값들을 0이 아닌 면적 가진 삼각형의 가장 큰 둘레를 계산하는 문제,Easy
+B104,숫자 카드,acmicpc,https://www.acmicpc.net/problem/10815,백준,두 배열을 비교하여 동일한 원소를 구하는 문제.,Easy
+B105,모의고사,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42840,programmers,"1번 문제부터 마지막 문제까지의 정답이 순서대로 들은 배열 answers가 주어졌을 때, 가장 많은 문제를 맞힌 사람이 누구인지 배열에 담아 return 하도록 solution 함수를 작성해주세요.",Easy
+B106,N개의 최소공배수,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/12953,programmers,"n개의 숫자를 담은 배열 arr이 입력되었을 때 이 수들의 최소공배수를 반환하는 함수, solution을 완성해 주세요.",Easy
+B107,정수 N개의 합,acmicpc,https://www.acmicpc.net/problem/15596,백준,"큐에 처음에 포함되어 있던 수 N이 주어진다. 그리고 지민이가 뽑아내려고 하는 원소의 위치가 주어진다. (이 위치는 가장 처음 큐에서의 위치이다.) 이때, 그 원소를 주어진 순서대로 뽑아내는데 드는 2번, 3번 연산의 최솟값을 출력하는 프로그램을 작성하시오.",Easy
+B108,문자열 집합,acmicpc,https://www.acmicpc.net/problem/14425,백준,총 N개의 문자열로 이루어진 집합 S가 주어진다. 입력으로 주어지는 M개의 문자열 중에서 집합 S에 포함되어 있는 것이 총 몇 개인지 구하는 프로그램을 작성하시오.,Easy
+B109,대칭 차집합,acmicpc,https://www.acmicpc.net/problem/1269,백준,"자연수를 원소로 갖는 공집합이 아닌 두 집합 A와 B가 있다. 이때, 두 집합의 대칭 차집합의 원소의 개수를 출력하는 프로그램을 작성",Easy
+B110,서로 다른 부분의 문자열 개수,acmicpc,https://www.acmicpc.net/problem/11478,백준,"문자열 S가 주어졌을 때, S의 서로 다른 부분 문자열의 개수를 구하는 프로그램을 작성하시오. 부분 문자열은 S에서 연속된 일부분을 말하며, 길이가 1보다 크거나 같아야 한다.",Easy
+B111,RGB 거리,acmicpc,https://www.acmicpc.net/problem/1149,백준,"집은 빨강, 초록, 파랑 중 하나의 색으로 칠해야 한다. 각각의 집을 빨강, 초록, 파랑으로 칠하는 비용이 주어졌을 때, 아래 규칙을 만족하면서 모든 집을 칠하는 비용의 최솟값을 구하는 문제",Easy
+B112,신기한 수,acmicpc,https://www.acmicpc.net/problem/17618,백준,"자연수 N 이하의 모든 자릿수의 합으로 나누어지는 ""신기한 수""의 개수를 구하는 문제",Easy
+B113,24,acmicpc,https://www.acmicpc.net/problem/1408,백준,"도현이가 임무를 시작한 시간과, 현재 시간이 주어졌을 때, 도현이에게 남은 시간을 구하는 문",Easy
+B114,국영수,acmicpc,https://www.acmicpc.net/problem/10825,백준,학생들의 성적을 주어진 조건에 맞게 정렬하는 문제,Easy
+B115,토너먼트,acmicpc,https://www.acmicpc.net/problem/1057,백준,두 학생이 스타 토너먼트에서 몇 라운드에서 대결하는지 구하는 문제,Easy
+B116,이진수,acmicpc,https://www.acmicpc.net/problem/3460,백준,"양의 정수 n이 주어졌을 때, 이를 이진수로 나타냈을 때 1의 위치를 모두 찾는 문제",Easy
+B117,추월,acmicpc,https://www.acmicpc.net/problem/2002,백준,터널 내에서 반드시 추월한 차량 수를 구하는 문제,Easy
+B118,TGN,acmicpc,https://www.acmicpc.net/problem/5063,백준,"광고 효과가 주어졌을 때, 광고를 해야할지 말아야할지 결정하는 문제",Easy
+B119,도비의 난독증 테스트,acmicpc,https://www.acmicpc.net/problem/2204,백준,주어진 단어들 중 대소문자를 구분하지 않고 사전순으로 가장 앞서는 단어를 찾는 문제,Easy
+B120,쇠막대기,acmicpc,https://www.acmicpc.net/problem/10799,백준,여러 개의 쇠막대기를 레이저로 절단하는 문제,Easy
+B122,ROT13,acmicpc,https://www.acmicpc.net/problem/11655,백준,"문자열이 주어졌을 때, ""ROT13""으로 암호화한 다음 출력하는 문제",Easy
+B123,골드바흐의 추측,acmicpc,https://www.acmicpc.net/problem/6588,백준,"백만 이하의 모든 짝수에 대해서, 이 추측을 검증하는 문제",Easy
+B129,단속카메라,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42884,programmers,"고속도로를 이동하는 차량의 경로 routes가 매개변수로 주어질 때, 모든 차량이 한 번은 단속용 카메라를 만나도록 하려면 최소 몇 대의 카메라를 설치해야 하는지",Easy
+B130,타겟 넘버,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/43165,programmers,"사용할 수 있는 숫자가 담긴 배열 numbers, 타겟 넘버 target이 매개변수로 주어질 때 숫자를 적절히 더하고 빼서 타겟 넘버를 만드는 방법의 수를 return",Easy
+B131,네트워크,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/43162,programmers,"컴퓨터의 개수 n, 연결에 대한 정보가 담긴 2차원 배열 computers가 매개변수로 주어질 때, 네트워크의 개수를 return 하도록 solution 함수를 작성하시오.",Easy
+B132,게임 맵 최단거리,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/1844,programmers,"게임 맵의 상태 maps가 매개변수로 주어질 때, 캐릭터가 상대 팀 진영에 도착하기 위해서 지나가야 하는 칸의 개수의 최솟값을 return 하도록 solution 함수를 완성해주세요. 단, 상대 팀 진영에 도착할 수 없을 때는 -1을 return 해주세요.",Easy
+B133,단어 변환,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/43163,programmers,"두 개의 단어 begin, target과 단어의 집합 words가 매개변수로 주어질 때, 최소 몇 단계의 과정을 거쳐 begin을 target으로 변환할 수 있는지 return 하도록 solution 함수를 작성해주세요.",Easy
+B134,N과 M(1),acmicpc,https://www.acmicpc.net/problem/15649,백준,"자연수 N과 M이 주어졌을 때, 1부터 N까지 자연수 중에서 중복 없이 M개를 고른 수열을 만족하는 길이가 M인 수열을 모두 구하는 프로그램을 작성하시오.",Easy
+B135,공주님의 정원,acmicpc,https://www.acmicpc.net/problem/2457,백준,주어진 조건에 맞춰 정원에 심을 수 있는 최소한의 꽃의 개수 구하기,Easy
+B136,Moo 게임,acmicpc,https://www.acmicpc.net/problem/5904,백준,"N이 주어졌을 때, Moo 수열의 N번째 글자를 구하는 프로그램",Easy
+B137,미친로봇,acmicpc,https://www.acmicpc.net/problem/1405,백준, 로봇의 이동 경로가 단순할 확률을 구하는 프로그램,Easy
+B138,2007년,acmicpc,https://www.acmicpc.net/problem/1924,백준,오늘은 2007년 1월 1일 월요일이다. 그렇다면 2007년 x월 y일은 무슨 요일일까? ,Easy
+B139,점프왕 쩰리,acmicpc,https://www.acmicpc.net/problem/16173,백준,게임 구역의 정보가 주어졌을 때 끝점의 도달 가능 여부를 구한,Easy
+B140,피보나치 수,acmicpc,https://www.acmicpc.net/problem/2747,백준,"n이 주어졌을 때, n번째 피보나치 수를 구하는 프로그램",Easy
+B141,캠핑,acmicpc,https://www.acmicpc.net/problem/4796,백준,"캠핑장을 연속하는 P일 중, L일동안만 사용할 수 있다. 강산이는 이제 막 V일짜리 휴가를 시작했다. 강산이가 캠핑장을 최대 며칠동안 사용할 수 있을까?",Easy
+B142,수들의 합,acmicpc,https://www.acmicpc.net/problem/1789,백준,"서로 다른 N개의 자연수의 합이 S라고 한다. S를 알 때, 자연수 N의 최댓값은 얼마일까?",Easy
+B143,막대기,acmicpc,https://www.acmicpc.net/problem/17608,백준,나란히 세워진 높이가 다른 막대기가 있다. 한쪽 끝에서 보았을 때 보이는 막대기의 갯수를 구하라.,Easy
+B144,요세푸스 문제,acmicpc,https://www.acmicpc.net/problem/1158,백준,"N과 K가 주어졌을 때 (N, K)-요세푸스 순열을 구하라.",Easy
+B145,N과 M(2),acmicpc,https://www.acmicpc.net/problem/15650,백준,"자연수 N과 M이 주어졌을 때, 조건을 만족하는 길이가 M인 수열을 모두 구하라",Easy
+B146,N과 M(3),acmicpc,https://www.acmicpc.net/problem/15651,백준,"자연수 N과 M이 주어졌을 때, 조건을 만족하는 길이가 M인 수열을 모두 구하라",Easy
+B147,N과 M(4),acmicpc,https://www.acmicpc.net/problem/15652,백준,"자연수 N과 M이 주어졌을 때, 조건을 만족하는 길이가 M인 수열을 모두 구하라",Easy
+B148,카드 놓기,acmicpc,https://www.acmicpc.net/problem/5568,백준,"n장의 카드에 적힌 숫자가 주어졌을 때, 그 중에서 k개를 선택해서 만들 수 있는 정수의 개수를 구하라",Easy
+B149,영단어 암기는 괴로워,acmicpc,https://www.acmicpc.net/problem/20920,백준,주어진 영단어 목록을 조건에 맞게 다시 배치하여 출력하라 ,Easy
+B150,시그널,acmicpc,https://www.acmicpc.net/problem/16113,백준,#과 .으로 이루어진 문자열을 해석하여 숫자로 출력하는 문제,Easy
+B151,떡 먹는 호랑이,acmicpc,https://www.acmicpc.net/problem/2502,백준,첫날과 둘째날에 주어진 떡의 개수를 알아내는 문제,Easy
+B152,알고리즘 수업 - 병합 정렬1,acmicpc,https://www.acmicpc.net/problem/24060,백준,병합 정렬에 대한 구현,Easy
+B153,칸토어 집합,acmicpc,https://www.acmicpc.net/problem/4779,백준,칸토어 집합을 재귀를 활용하여 구현,Easy
+B154,스타트와 링크,acmicpc,https://www.acmicpc.net/problem/14889,백준,스타트 팀과 링크 팀의 능력치 차이의 최솟값을 구하는 문제,Easy
+B155,가장 긴 증가하는 부분 수열,acmicpc,https://www.acmicpc.net/problem/11053,백준,수열 중에 오름차순으로 증가하는 가장 긴 수열을 찾아내는 문제,Easy
+B156,아 맞다 마늘,acmicpc,https://www.acmicpc.net/problem/32978,백준,"곰곰이 요리 과정을 복기하던 현빈이는 요리하는 과정에서 정확히 하나의 요리 재료를 빼먹었다는 것을 떠올렸다.
+현빈이가 요리하는 과정에서 무슨 재료를 빼먹었는지 맞혀보자.",Easy
+B157,카드1,acmicpc,https://www.acmicpc.net/problem/2161,백준,"N장의 카드가 있다. 가장 아래 1부터 순서대로 놓여있다.
+우선, 제일 위에 있는 카드를 바닥에 버린다. 그 다음, 제일 위에 있는 카드를 제일 아래에 있는 카드 밑으로 옮긴다.
+N이 주어졌을 때, 버린 카드들을 순서대로 출력하고, 마지막에 남게 되는 카드를 출력하는 프로그램을 작성하시오.",Easy
+B158,식당 입구 대기 줄,acmicpc,https://www.acmicpc.net/problem/26042,백준,"학생이 학교 식당에 도착하고 식사가 준비되는 n개의 정보가 저장된 A가 주어진다. A에 저장된 첫 번째 정보부터 n번째 정보까지 순서대로 처리한 다음, 식당 입구에 줄을 서서 대기하는 학생 수가 최대가 되었던 순간의 학생 수와 이때 식당 입구의 맨 뒤에 대기 중인 학생의 번호를 출력하자. 대기하는 학생 수가 최대인 경우가 여러 번이라면 맨 뒤에 줄 서 있는 학생의 번호가 가장 작은 경우를 출력하자.",Easy
+B159,차집합,acmicpc,https://www.acmicpc.net/problem/1822,백준,몇 개의 자연수로 이루어진 두 집합 A와 B에서 집합 A에는 속하면서 집합 B에는 속하지 않는 모든 원소를 구하는 문제,Easy
+B160,소수 팰린드롬,acmicpc,https://www.acmicpc.net/problem/1747,백준,"N보다 크거나 같고, 소수이면서 팰린드롬인 수 중에서 가장 작은 수를 구하는 문제이다.",Easy
+B161,효율적인 해킹,acmicpc,https://www.acmicpc.net/problem/1325,백준,"A가 B를 신뢰하는 경우에는 B를 해킹하면, A도 해킹할 수 있다. 한 번에 가장 많은 컴퓨터를 해킹할 수 있는 컴퓨터의 번호를 출력하는 프로그램을 작성하시오.",Easy
+B162,현명한 나이트,acmicpc,https://www.acmicpc.net/problem/18404,백준,나이트가 말을 잡기 위해 이동해야 하는 최소 이동 회수 구하기,Easy
+B163,새치기,acmicpc,https://www.acmicpc.net/problem/32173,백준,새치기 여부에 따라 변화하는 학생들의 만족도 최댓값 구하기,Easy
+B164,조커 찾기 2,acmicpc,https://www.acmicpc.net/problem/32174,백준,쿼리 이후의 조커의 위치 구하기,Easy
+B165,permutation making,acmicpc,https://www.acmicpc.net/problem/22952,백준,1~N의 숫자로만 중복 없이 구성되는 수열 중 특정 조건을 만족하는 수열 찾기,Easy
+B166,영웅이는 2의 거듭 제곱을 좋아해! 영웅이는 2의 거듭 제곱을 좋아해!,acmicpc,https://www.acmicpc.net/problem/20153,백준,"각 수를 2의 거듭제곱으로 나타냈을 때, 계수가 홀수인 2의 거듭제곱의 합이 최대가 되도록 하는 경우 구하기",Easy
+B167,수익,acmicpc,https://www.acmicpc.net/problem/4097,백준,가장 많은 수익을 올린 구간 찾기,Easy
+B168,단지번호붙이기,acmicpc,https://www.acmicpc.net/problem/2667,백준,집들로 구성된 단지의 개수와 단지 내의 집의 개수 구하기,Easy
+B169,Subsets,acmicpc,https://www.acmicpc.net/problem/6948,백준,"집합 원소나 집합에 대한 집합 부등식이 주어질 때, 최종적으로 각 집합이 가지게 되는 원소들을 오름차순으로 출력하기",Easy
+B170,킥다운,acmicpc,https://www.acmicpc.net/problem/1195,백준,이'와 '홈'이 있는 두 기어를 맞물려 만들 수 있는 킥다운 장치 중 최소 길이 구하기,Easy
+B171,Find the House,acmicpc,https://www.acmicpc.net/problem/23568,백준,"집으로 가는 방법에 대한 경로 조각이 무작위로 주어질 때, 출발지로부터 집으로 가는 경로를 이어 집의 위치 찾기",Easy
+B172,귀여운 라이언,acmicpc,https://www.acmicpc.net/problem/15565,백준,"라이언 인형과 어피치 인형이 임의로 주어질 때, 라이언 인형이 K개 이상 있는 가장 작은 연속된 인형들의 집합의 크기를 구하기",Easy
+B173,택배 색칠,acmicpc,https://www.acmicpc.net/problem/25550,백준,다른 상자나 바닥으로 둘러싸인 택배 상자의 수 구하기,Easy
+B174,A+B - 10 (제2편),acmicpc,https://www.acmicpc.net/problem/30924,백준,"채점기와의 인터랙티브(상호작용)를 통해 1 이상 10,000 이하의 정수 A, B에 대해 A+B의 값 찾기",Easy
+B175,점프왕 쩰리 (Large),acmicpc,https://www.acmicpc.net/problem/16174,백준,게임 구역의 정보가 주어졌을 때 끝점의 도달 가능 여부 구하기,Easy
+B176,홀수로 나눠라! 짝수로 나눠라!,acmicpc,https://www.acmicpc.net/problem/32711,백준,"임의의 수열을 연속된 원소들로 구성된 부분수열로 나눌 때, 합이 홀수인 홀수 개의 집합 혹은 합이 짝수인 짝수 개의 집합으로 나눌 수 있는지 판별하기",Easy
+B177,의상,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42578,programmers,의상의 종류와 그에 맞는 의상들에 대해서 다른 종류의 의상들로만 몇 개의 조합이 가능한지 계산해주자,Easy
+B178,2xn 타일링,acmicpc,https://www.acmicpc.net/problem/11726,백준,"2×n 크기의 직사각형을 1×2, 2×1 타일로 채우는 방법의 수를 구하기",Easy
+B179,2xn 타일링,acmicpc,https://www.acmicpc.net/problem/11726,백준,"2×n 크기의 직사각형을 1×2, 2×1 타일로 채우는 방법의 수를 구하기",Easy
+B180,2×n 타일링 2,acmicpc,https://www.acmicpc.net/problem/11727,백준,"2×n 크기의 직사각형을 1×2, 2×1, 2x2 타일로 채우는 방법의 수를 구하기",Easy
+B181,최소 힙,acmicpc,https://www.acmicpc.net/problem/1927,백준,최소 힙을 구현하라,Easy
+B182,최대 힙,acmicpc,https://www.acmicpc.net/problem/11279,백준,최대 힙을 구현하라,Easy
+B183,괄,acmicpc,https://www.acmicpc.net/problem/9012,백준,주어진 괄호 문자열에 대해서 해당 문자열이 올바른 괄호(VPS)인지 판단하는 문,Easy
+B184,피보나치 함수,acmicpc,https://www.acmicpc.net/problem/1003,백준,"N이 주어졌을 때, fibonacci(N)을 호출했을 때, 0과 1이 각각 몇 번 출력되는지 구하는 프로그램을 작성하시오.",Easy
+B185,자기복제수,acmicpc,https://www.acmicpc.net/problem/2028,백준,수가 주어졌을 때 그 수가 자기복제수인지 구하는 문제,Easy
+B186,MultiMax,acmicpc,https://www.acmicpc.net/problem/14753,백준,n개의 숫자 카드 중 2개 또는 3개의 카드를 뽑은 후 전부 곱했을 때 나올 수 있는 가장 높은 수를 구하는 문제이다.,Easy
+B187,Q-인덱스,acmicpc,https://www.acmicpc.net/problem/13333,백준,논문 목록 중에서 k번 이상 인용된 논문이 k편 이상이고 나머지 n-k편의 논문들 인용 회수가 각각 k번 이하일 때 k인 경우를 만족할 때 그에 대한 Q-인덱스를 계산하는 문제이다.,Easy
+B188,행렬게임,acmicpc,https://www.acmicpc.net/problem/32822,백준,두 행렬이 주어지고 열에 대한 목록이 주어졌을 때 절대값을 최대화하는 행에 대해 선택하여 만들 수 있는 최대값을 구하는 문제이다.,Easy
+B189,Byte Coin,acmicpc,https://www.acmicpc.net/problem/17521,백준,바이트 코인 등락 그래프가 주어질 때 가장 높은 금액을 만들 수 있는 전략을 찾아 가장 높은 금액을 만드는 문제이다.,Easy
+C001,Sum of All Subset XOR Totals,leet,https://leetcode.com/problems/sum-of-all-subset-xor-totals/,leetcode,배열 nums가 주어지면 nums의 모든 하위 집합에 대한 모든 XOR 합계의 합계를 반환,Easy
+C002,Binary Watch,leet,https://leetcode.com/problems/binary-watch/,leetcode,"현재 켜져 있는 LED 수를 나타내는 정수가 주어질때, 시계가 나타낼 수 있는 모든 가능한 시간을 구하는 문제.",Easy
+C003,Complement of Base 10 Integer,leet,https://leetcode.com/problems/complement-of-base-10-integer/,leetcode,"이진 표현에서 0을 1로, 1을 0으로 모두 뒤집을 때 얻게 되는 정수인 보수를 구하는 문제.",Easy
+C004,분해합,acmicpc,https://www.acmicpc.net/problem/2231,백준,"자연수 N의 분해합은 N과 N을 이루는 각 자리수의 합이며, 자연수 M의 분해합이 N일 때, M은 N의 생성자이다. 자연수 N이 주어졌을 때, N의 가장 작은 생성자를 구하는 문제.",Easy
+C005,완주하지 못한 선수,programmers,https://programmers.co.kr/learn/courses/30/lessons/42576,programmers,"마라톤에 참여한 선수들의 이름이 담긴 배열 participant와 완주한 선수들의 이름이 담긴 배열 completion이 주어질 때, 완주하지 못한 선수의 이름을 return ",Easy
+C006,First Unique Character in a String,leet,https://leetcode.com/problems/first-unique-character-in-a-string/,leetcode,문자열 s가 주어지면 그 안에 있는 반복되지 않는 첫 번째 문자를 찾아 인덱스를 반환,Easy
+C007,Isomorphic Strings,leet,https://leetcode.com/problems/isomorphic-strings/,leetcode,두 개의 문자열 s와 t가 주어졌을 때 동형(isomorphic)인지 확인,Easy
+C008,Keyboard Row,leet,https://leetcode.com/problems/keyboard-row/,leetcode,단어 배열이 주어졌을 때 미국식 키보드의 한 행의 알파벳 문자만 사용해 입력할 수 있는 단어를 반환,Easy
+C009,Longest Palindrome,leet,https://leetcode.com/problems/longest-palindrome/,leetcode,소문자 또는 대문자로 구성된 문자열 s가 주어지면 해당 문자로 만들 수 있는 가장 긴 회문의 길이를 반환,Easy
+C010,Missing Number,leet,https://leetcode.com/problems/missing-number/,leetcode,"[0, n] 범위의 n개의 고유한 숫자를 포함하는 배열에서 누락된 범위의 유일한 숫자를 반환",Easy
+C011,Destination City,leet,https://leetcode.com/problems/destination-city/,leetcode,다른 도시로 나가는 경로가 없는 목적지 도시를 반환,Easy
+C012,Find Lucky Integer in an Array,leet,https://leetcode.com/problems/find-lucky-integer-in-an-array/,leetcode,배열의 행운의 정수를 반환. 행운의 정수가 여러 개인 경우 그 중 가장 큰 정수를 반환.,Easy
+C013,Distribute Candies,leet,https://leetcode.com/problems/distribute-candies/,leetcode,"길이가 n인 정수 배열 candyType이 주어질때,  n/2개만 먹는다면 먹을 수 있는 캔디의 최대 수를 반환.",Easy
+C014,Find Common Characters,leet,https://leetcode.com/problems/find-common-characters/,leetcode,문자열 배열 단어가 주어지면 단어 내의 모든 문자열에 표시되는 모든 문자의 배열을 반환,Easy
+C015,Unique Email Addresses,leet,https://leetcode.com/problems/unique-email-addresses/,leetcode,각 email[i]에 하나의 이메일을 보내는 이메일 문자열 배열이 주어지면 실제로 메일을 수신하는 서로 다른 주소의 수를 반환,Easy
+C016,Linked List Cycle,leet,https://leetcode.com/problems/linked-list-cycle/,leetcode,연결 목록의 머리가 주어지면 연결 목록에 주기가 있는지 확인,Easy
+C017,Second Largest Digit in a String,leet,https://leetcode.com/problems/second-largest-digit-in-a-string/,leetcode,alphanumeric 문자열 s가 주어지면 s에 나타나는 두 번째로 큰 숫자를 반환하거나 존재하지 않는 경우 -1을 반환,Easy
+C018,Uncommon Words from Two Sentences,leet,https://leetcode.com/problems/uncommon-words-from-two-sentences/,leetcode,두 문장 s1과 s2가 주어졌을 때 중복되지 않은 모든 단어의 목록을 반환,Easy
+C019,Valid Anagram,leet,https://leetcode.com/problems/valid-anagram/,leetcode,두 문자열과 t가 주어졌을 때 t가 s의 애너그램이면 true를 반환하고 그렇지 않으면 false를 반환,Easy
+C020,Roman to Integer,leet,https://leetcode.com/problems/roman-to-integer/,leetcode,주어진 로만 숫자를 정수로 변환,Easy
+C021,Two City Scheduling,leet,https://leetcode.com/problems/two-city-scheduling/,leetcode,각 도시에 정확히 n명의 사람이 도착하도록 모든 사람을 도시로 데려다 주는 최소 비용을 반환하는 문제,Medium
+C022,소수 만들기,programmers,https://programmers.co.kr/learn/courses/30/lessons/12977,programmers,주어진 숫자 중 3개의 수를 더했을 때 소수가 되는 경우의 개수를 구하는 문제,Medium
+C023,블라인드,acmicpc,https://www.acmicpc.net/problem/2799,백준,"문제에 *과 . 으로 만들어진 블라인드 모양이  총 5 타입이 있다. 창문에 모양을 입력 받고, 각 블라인드 타입이 몇 개 있는지 출력한다.",Medium
+C024,멀쩡한 사각형,programmers,https://programmers.co.kr/learn/courses/30/lessons/62048,programmers,"가로길이 W, 세로 길이가 H인 직사각형에서 대각선 꼭지점 2개를 잇는 선을 그었을 때, 선이 그어지지 않은 정사각형의 갯수를 구하는 문제.",Medium
+C025,약수의 개수와 덧셈,programmers,https://programmers.co.kr/learn/courses/30/lessons/77884,programmers,"두 정수가 매개변수로 주지고, 각 수에서 약수의 개수가 짝수인 수는 더하고, 약수의 개수가 홀수인 수는 뺀 수를 return 하도록 하는 함수 작성",Medium
+C026,리모컨,acmicpc,https://www.acmicpc.net/problem/1107,백준,"이동하고자 하는 채널 N과 고장난 버튼이 주어졌을 때, N으로 이동하기 위한 최소 버튼 조작 횟수를 출력하는 문제.",Medium
+C027,날짜 계산,acmicpc,https://www.acmicpc.net/problem/1476,백준,"준규가 사는 나라에서 E, S, M이 우리가 알고 있는 연도로 몇 년인지 구하는 프로그램 (1 ≤ E ≤ 15, 1 ≤ S ≤ 28, 1 ≤ M ≤ 19)",Medium
+C028,빠른 A+B,acmicpc,https://www.acmicpc.net/problem/15552,백준,주어진 두 수의 합을 구하는 문제.,Medium
+C029,손익분기점,acmicpc,https://www.acmicpc.net/problem/1712,백준,"비용 A, B, C 가 주어졌을 때, 손익분기점을 구하는 문제",Medium
+C030,과일 서리,acmicpc,https://www.acmicpc.net/problem/17213,백준,"N개의 과일을 최소 각각 하나씩 포함하여 M개 훔치려 할 때, 훔칠 수 있는 경우의 수를 구하는 문제.",Medium
+C031,다항 함수의 적분,acmicpc,https://www.acmicpc.net/problem/17214,백준,최대 일차 일변수 다항식이 주어졌을 때 그 함수를 적분한 결과를 구하는 문제.,Medium
+C032,벌집,acmicpc,https://www.acmicpc.net/problem/2292,백준,"중앙의 방 1부터 시작해서 돌아나오면서 1씩 증가하는 벌집이 있을 때, 1번방에서 N번방까지 최소 이동 횟수를 구하는 문제.",Medium
+C033,삼각김밥,acmicpc,https://www.acmicpc.net/problem/2783,백준,"각기 다른 중량의 가격에서 1000g별 가격을 계산하고, 최저값을 출력하는 문제.",Medium
+C034,설탕 배달,acmicpc,https://www.acmicpc.net/problem/2839,백준,"무게가 다른 두 가지 봉지가 있을 때, 무게 N에 정확하게 맞추어 최소 봉지 개수 구하는 문제.",Medium
+C035,직각삼각형,acmicpc,https://www.acmicpc.net/problem/3000,백준,"빗변을 이루는 두 점을 고르고, 직각삼각형이 되기 위해 필요한 나머지 한 점이 존재하는지 찾는 문제.",Medium
+C036,백설 공주와 일곱 난쟁이,acmicpc,https://www.acmicpc.net/problem/3040,백준,주어진 9개의 정수 중 합이 100이 되는 7개의 정수를 구하는 문제.,Medium
+C037,피보나치 수의 개수,acmicpc,https://www.acmicpc.net/problem/6571,백준,"두 수 a와 b가 주어졌을 때, 구간 [a, b]에 포함되는 피보나치 수의 개수를 구하는 프로그램",Medium
+C038,화학자의 문장 (목록 중 9번),codeground,https://www.codeground.org/practice%20%209%EB%B2%88%20%EB%AC%B8%EC%A0%9C,codeground,주어진 화학기호로 전체 문장을 만들 수 있는지 구하는 문제.,Medium
+C039,Count and Say,leet,https://leetcode.com/problems/count-and-say/,leetcode,양의 정수 n이 주어지면 count-and-say sequence의 n번째 항을 반환하는 함수 작성,Medium
+C040,Repeated String Match,leet,https://leetcode.com/problems/repeated-string-match/,leetcode,"두 개의 문자열이 주어지고, 두 문자열을 연결했을 때 첫 번째 문자열이 반복되는 개수를 출력한다.",Medium
+C041,Restore IP Addresses,leet,https://leetcode.com/problems/restore-ip-addresses/,leetcode,아이피 주소들의 String 배열이 주어진다. 각 아이피 주소가 유효한지 아닌지를 판별하는 문제이다. 유효한 아이피의 조건은 문제에서 주어진다.,Medium
+C042,ZigZag Conversion,leet,https://leetcode.com/problems/zigzag-conversion/,leetcode,주어진 문자열의 각 문자를 지그재그 패턴으로 만든 후에 가로로 각 문자를 읽었을 때 만들어지는 문자열을 반환하는 함수를 작성한다.  ,Medium
+C043,방문 길이,programmers,https://programmers.co.kr/learn/courses/30/lessons/49994,programmers,"게임 캐릭터를 4가지 명령어를 통해 움직이려 한다. 명령어가 String으로 주어질 때, 게임 캐릭터가 처음 걸어본 길의 길이를 구하는 문제",Medium
+C044,팰린드롬 공포증,swexpert,https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AW5jJcZ68LsDFATQ&categoryId=AW5jJcZ68LsDFATQ&categoryType=CODE,swexpert,앞 뒤로 뒤집어도 똑같은 문자열을 ‘팰린드롬’ 이라고 한다. 문자열에 있는 문자들을 섞어서 길이 2 이상의 팰린드롬이 등장하지 않는지 판별하는 문제,Medium
+C045,아기 석환 뚜루루 뚜루,acmicpc,https://www.acmicpc.net/problem/15947,백준,노래 가사와 정수 N이 주어지면 가사의 속에서 N번째 단어를 출력하는 문제,Medium
+C046,IBM 빼기 1,acmicpc,https://www.acmicpc.net/problem/6321,백준,"입력으로 주어진 컴퓨터 이름에 대해서, 한 줄에 하나씩 각 글자를 알파벳 다음 순서로 써서 출력한다. ",Medium
+C047,Decode String,leet,https://leetcode.com/problems/decode-string/,leetcode,인코딩된 문자열을 디코딩하는 문제. 인코딩 규칙은 k[인코딩 문자열]. 디코딩시 인코딩 문자열을 k번 반복 하여 나타냄,Medium
+C048,Next Greater Element II,leet,https://leetcode.com/problems/next-greater-element-ii/,leetcode,원형정수배열이 주어질때 모든 요소에 대해 순환적으로 찾아나가며 해당 숫자 다음으로 큰 숫자를 찾아 배열로 리턴하는 문제. 단 큰 숫자가 없을시 -1 ,Medium
+C049,Simplify Path,leet,https://leetcode.com/problems/simplify-path/,leetcode,절대경로인 문자열이 주어질때 표준경로로 반환하는 문제,Medium
+C050,미궁 속의 방  (목록 중 6번),codeground,https://www.codeground.org/practice%20%206%EB%B2%88%20%EB%AC%B8%EC%A0%9C,codeground,"내부의 방끼리만 상하좌우로 연결된 N^2 개의 방이 있을 때, target으로 가기 위해 방문한 모든 방의 번호를 구하는 문제.",Medium
+C051,Wiggle Sort II,leet,https://leetcode.com/problems/wiggle-sort-ii/,leetcode,"입력받은 정수 배열에서 앞의 수보다 뒤의 수가 크고, 그 다음은 뒤의 수가 작고, 또 그다음은 뒤의 수가 큰 방식으로 배열을 재정렬하는 문제",Medium
+C052,볼링 점수 계산,acmicpc,https://www.acmicpc.net/problem/17215,백준,"쓰러뜨린 볼링핀의 개수(스트라이크 등을 뜻하는 S, P, -)를 나타내는 문자열이 주어졌을 때, 볼링 규칙에 따라 볼링점수를 계산하는 문제.",Medium
+C053,Remove All Adjacent Duplicates in String II,leet,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/,leetcode,"문자열과 정수 k가 주어졌을 때, 연속한 문자가 k만큼 같으면 제거해야 하는 문제. 이 때, 제거 후의 문자열에서도 연속한 문자가 k만큼 같으면 계속 제거해야 한다.",Medium
+C054,Reverse Substrings Between Each Pair of Parentheses,leet,https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/,leetcode,"괄호를 포함한 문자열이 주어졌을 때, 가장 안쪽 괄호부터 시작하여 괄호쌍 내의 문자열을 반전시켜 괄호는 제외하고 출력하는 문제.",Medium
+C055,진용이네 주차타워,swexpert,https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AW9j74FacD0DFAUY&categoryId=AW9j74FacD0DFAUY&categoryType=CODE,swexpert,"주차 가능한 공간 중 번호가 가장 작은 공간에 주차하도록 할때, 주차장이 오늘 하루 벌어들일 총 수입(차량의 무게*주차 공간의 단위 무게당 금액을)을 계산하는 문제",Medium
+C056,Reconstruct Original Digits from English,leet,https://leetcode.com/problems/reconstruct-original-digits-from-english/,leetcode,"0-9의 숫자를 표현하는 문자열이 문자 순서가 섞여서 주어졌을 때, 문자열에 포함된 숫자를 오름차순으로 출력하는 문제.",Medium
+C057,단어 정렬,acmicpc,https://www.acmicpc.net/problem/1181,백준,"알파벳 소문자로 된 단어들이 주어질 때, 길이가 짧은 것 부터, 길이가 같을 경우 사전 순으로 정렬하는 문제",Medium
+C058,K번째 수,acmicpc,https://www.acmicpc.net/problem/11004,백준,"N개의 숫자가 주어졌을 때, 정렬한 후 앞에서부터 K번째의 수를 구하는 문제.",Medium
+C059,Spiral Matrix,leet,https://leetcode.com/problems/spiral-matrix/,leetcode,행렬이 주어질때 시계방향으로 돌며 그 순서에 따른 리스트를 만들어 반환하는 문제,Medium
+C060,Pancake Sorting,leet,https://leetcode.com/problems/pancake-sorting/,leetcode,정렬되지 않은 정수배열을 0~(배열크기-1) 중 수를 골라 뒤집기를 반복하며 배열을 순차적으로 정렬되게 한다. 정렬이 될때까지 뒤집은 개수를 하나의 배열로 만드는 문제,Medium
+C061,특별상,acmicpc,https://www.acmicpc.net/problem/25391,백준,미술대회의 수상자들의 점수의 합의 최댓값을 구하는 문제,Medium
+C062,캠퍼스와 도로(1)  (목록 중 15번),codeground,https://www.codeground.org/practice%20%2015%EB%B2%88%20%EB%AC%B8%EC%A0%9C,codeground,"각 대학을 통과하는 차량에 대해서 통행료를 받을 수 있는데, 대학과 도로의 개수가 주어질때 통행료를 받을 가능성이 전혀 없는 대학을 구하는 문제",Medium
+C063,수 찾기,acmicpc,https://www.acmicpc.net/problem/1920,백준,"N개의 정수와 target이 주어졌을 때, N개의 정수 안에 target이 존재하는지 찾아내는 문제.",Medium
+C064,좋은 수  (목록 중 7번),codeground,https://www.codeground.org/practice%20%207%EB%B2%88%20%EB%AC%B8%EC%A0%9C,codeground,주어진 수열에서 '좋은수'(자신보다 앞에 있는 수 세 개의 합으로 자기 자신을 나타낼 수 있는 수)의 개수를 구하는 문제.,Medium
+C065,Insertion Sort List,leet,https://leetcode.com/problems/insertion-sort-list/,leetcode,단일 링크 목록의 헤드가 지정된 경우 삽입 정렬을 사용하여 목록을 정렬하고 정렬된 목록의 헤드를 반환,Medium
+C066,영화감독 숌,acmicpc,https://www.acmicpc.net/problem/1436,백준,"첫 번째 영화의 제목이 세상의 종말 666, 두 번째는 1666, 세번째 2666, 3666,,,, ..일때 N번째 영화의 제목에 들어간 숫자를 출력",Medium
+C067,블랙잭,acmicpc,https://www.acmicpc.net/problem/2798,백준,"N장의 카드에 써져 있는 숫자가 주어졌을 때, M을 넘지 않으면서 M에 최대한 가까운 카드 3장의 합을 구해 출력",Medium
+C070,회의실배정,acmicpc,https://www.acmicpc.net/problem/1931,백준,"각 회의 I에 대해 시작시간과 끝나는 시간이 주어져 있고, 각 회의가 겹치지 않게 하면서 회의실을 사용할 수 있는 회의의 최대 개수를 찾아보기",Medium
+C071,오르막길,acmicpc,https://www.acmicpc.net/problem/2846,백준,"길의 측정높이가 배열로 주어질때, 가장 큰 오르막길(부분 수열의 첫 번째 숫자와 마지막 숫자의 차이)크기 구하는 문제",Medium
+C072,고득점,acmicpc,https://www.acmicpc.net/problem/3663,백준,입력하려는 이름이 주어질때 조이스틱으로 최소 몇번을 움직여서 입력 가능한지 구하는 문제 ,Medium
+C073,정돈된 배열,acmicpc,https://www.acmicpc.net/problem/2142,백준,"2차원 배열이 주어졌을 때, 이러한 배열이 정돈된 배열인지 확인",Medium
+C074,Search in Rotated Sorted Array II,leet,https://leetcode.com/problems/search-in-rotated-sorted-array-ii/,leetcode,"감소하지 않는 순서로 된 정수 배열이 주어질경우, 어떤 인덱스를 기준으로 회전하는데 회전 후 해당 인덱스의 값이 배열에 존재하면 true를 반환하는 문제",Medium
+C075,Search in Rotated Sorted Array,leet,https://leetcode.com/problems/search-in-rotated-sorted-array/,leetcode,"오름차순으로 정렬된 배열이 특정 축을 기준으로 회전하는데, 해당 target 값을 찾아내는 문제",Medium
+C076,Container With Most Water,leet,https://leetcode.com/problems/container-with-most-water/,leetcode,"x축은 인덱스, y축은 숫자인 막대 그래프가 여러개 주어질때, 가로로 선을 그었을 때 가장 많은 양의 물을 담을 수 있는 면적 구하는 문제",Medium
+C077,House Robber,leet,https://leetcode.com/problems/house-robber/,leetcode,"각 집의 금액을 나타내는 정수 배열 번호가 주어질때, 인접한 주택 두 채에 침입하지 않고 훔칠 수 있는 최대 돈 구하기",Medium
+C078,Uncrossed Lines,leet,https://leetcode.com/problems/uncrossed-lines/,leetcode,주어진 조건에 맞게 그릴 수 있는 최대 연결선 수를 반환,Medium
+C079,Stone Game,leet,https://leetcode.com/problems/stone-game/,leetcode,"일렬로 배열된 말뚝의 수는 짝수이며, 각 말뚝은 양의 정수 'piles[i]'을 가진다. 번갈아가며 돌을 가져가고 게임의 목적은 가장 많은 돌을 가지고 끝내는 것이다. ",Medium
+C080,체스판 다시 칠하기,acmicpc,https://www.acmicpc.net/problem/1018,백준,"M*N의 보드를 8*8의 체스판으로 만드려고 할 때, 다시 칠해야하는 정사각형 개수의 최솟값을 구하는 문제. 단, 검/흰이 번갈아가며 색칠해져있지 않다.",Medium
+C081,Brick Wall,leet,https://leetcode.com/problems/brick-wall/,leetcode,벽에 대한 정보가 들어 있는 2D 배열 벽에 주어진 조건대로 수직선을 그린 후 교차된 최소 벽돌 수를 반환,Medium
+C082,Top K Frequent Elements,leet,https://leetcode.com/problems/top-k-frequent-elements/,leetcode,정수 배열 nums와 정수 k가 주어지면 k개의 가장 빈번한 요소를 반환,Medium
+C083,가르침,acmicpc,https://www.acmicpc.net/problem/1062,백준,"가르치는 글자수인 K가 주어졌을 때, 주어진 N개의 단어 중 읽을 수 있는 단어 개수의 최댓값을 구하는 문제.",Medium
+C084,스도쿠,acmicpc,https://www.acmicpc.net/problem/2580,백준,"9*9 스도쿠 판이 주어졌을 때, 스도쿠 판의 빈 칸을 채워서 출력하는 문제. 방법이 여럿일 때는 하나만 출력.",Medium
+C085,좋은 수열,acmicpc,https://www.acmicpc.net/problem/2661,백준,"1, 2, 3으로만 이루어져 있는 길이가 N인 좋은 수열 중, 가장 작은 수를 나타내는 수열을 출력하는 문제.",Medium
+C086,부분수열의 합,acmicpc,https://www.acmicpc.net/problem/1182,백준,"수열의 부분수열 중, 원소를 다 더한 값이 S가 되는 경우의 수를 구하는 문제.",Medium
+C087,Linked List Cycle II,leet,https://leetcode.com/problems/linked-list-cycle-ii/,leetcode,연결된 목록이 지정된 경우 주기가 시작되는 노드를 반환,Medium
+C088,Integer to Roman,leet,https://leetcode.com/problems/integer-to-roman/,leetcode,정수가 주어지면 로마 숫자로 변환,Medium
+C089,Longest Substring Without Repeating Characters,leet,https://leetcode.com/problems/longest-substring-without-repeating-characters/,leetcode,문자를 반복하지 않고 가장 긴 하위 문자열의 길이를 찾기,Medium
+C090,Word Break,leet,https://leetcode.com/problems/word-break/,leetcode,문자열 s를 하나 이상의 dictionary 로 공백으로 구분된 시퀀스로 분할할 수 있는 경우 true를 반환,Medium
+C091,위장,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42578,programmers,스파이가 가진 의상들이 담긴 2차원 배열 clothes가 주어질 때 서로 다른 옷의 조합의 수를 return 하도록 solution 함수를 작성해주세요.,Medium
+C092,기능개발,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42586,programmers,먼저 배포되어야 하는 순서대로 작업의 진도가 적힌 정수 배열 progresses와 각 작업의 개발 속도가 적힌 정수 배열 speeds가 주어질 때 각 배포마다 몇 개의 기능이 배포되는지를 return 하도록 solution 함수를 완성하세요.,Medium
+C093,프린터,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42587,programmers,"현재 대기목록에 있는 문서의 중요도가 순서대로 담긴 배열 priorities와 내가 인쇄를 요청한 문서가 현재 대기목록의 어떤 위치에 있는지를 알려주는 location이 매개변수로 주어질 때, 내가 인쇄를 요청한 문서가 몇 번째로 인쇄되는지 return 하도록 solution 함수를 작성해주세요.",Medium
+C094,다리를 지나는 트럭,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42583,programmers,"solution 함수의 매개변수로 다리에 올라갈 수 있는 트럭 수 bridge_length, 다리가 견딜 수 있는 무게 weight, 트럭 별 무게 truck_weights가 주어집니다. 이때 모든 트럭이 다리를 건너려면 최소 몇 초가 걸리는지 return 하도록 solution 함수를 완성하세요.",Medium
+C095,주식가격,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42584,programmers,"초 단위로 기록된 주식가격이 담긴 배열 prices가 매개변수로 주어질 때, 가격이 떨어지지 않은 기간은 몇 초인지를 return 하도록 solution 함수를 완성하세요.",Medium
+C096,더맵게,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42626,programmers,"Leo가 가진 음식의 스코빌 지수를 담은 배열 scoville과 원하는 스코빌 지수 K가 주어질 때, 모든 음식의 스코빌 지수를 K 이상으로 만들기 위해 섞어야 하는 최소 횟수를 return 하도록 solution 함수를 작성해주세요.",Medium
+C098,소수찾기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42839,programmers,"각 종이 조각에 적힌 숫자가 적힌 문자열 numbers가 주어졌을 때, 종이 조각으로 만들 수 있는 소수가 몇 개인지 return 하도록 solution 함수를 완성해주세요.",Medium
+C099,카펫,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42842,programmers,"Leo가 본 카펫에서 갈색 격자의 수 brown, 노란색 격자의 수 yellow가 매개변수로 주어질 때 카펫의 가로, 세로 크기를 순서대로 배열에 담아 return 하도록 solution 함수를 작성해주세요.",Medium
+C100,피로도,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/87946,programmers,"이 게임에는 하루에 한 번씩 탐험할 수 있는 던전이 여러개 있는데, 한 유저가 오늘 이 던전들을 최대한 많이 탐험하려 합니다. 유저의 현재 피로도 k와 각 던전별 ""최소 필요 피로도"", ""소모 피로도""가 담긴 2차원 배열 dungeons 가 매개변수로 주어질 때, 유저가 탐험할수 있는 최대 던전 수를 return 하도록 solution 함수를 완성해주세요.",Medium
+C101,등굣길,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42898,programmers,"격자의 크기 m, n과 물이 잠긴 지역의 좌표를 담은 2차원 배열 puddles이 매개변수로 주어집니다. 오른쪽과 아래쪽으로만 움직여 집에서 학교까지 갈 수 있는 최단경로의 개수를 1,000,000,007로 나눈 나머지를 return 하도록 solution 함수를 작성해주세요.",Medium
+C102,이진변환 반복하기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/70129,programmers,"0과 1로 이루어진 문자열 s가 매개변수로 주어집니다. s가 ""1""이 될 때까지 계속해서 s에 이진 변환을 가했을 때, 이진 변환의 횟수와 변환 과정에서 제거된 모든 0의 개수를 각각 배열에 담아 return 하도록 solution 함수를 완성해주세요.",Medium
+C103,숫자의 표현,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/12924,programmers,"자연수 n이 매개변수로 주어질 때, 연속된 자연수들로 n을 표현하는 방법의 수를 return하는 solution를 완성해주세요.",Medium
+C105,줄 서는 방법,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/12936,programmers,"사람의 수 n과, 자연수 k가 주어질 때, 사람을 나열 하는 방법을 사전 순으로 나열 했을 때, k번째 방법을 return하는 solution 함수를 완성해주세요.",Medium
+C106,최고의 집합,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/12938,programmers,"집합의 원소의 개수 n과 모든 원소들의 합 s가 매개변수로 주어질 때, 최고의 집합을 return 하는 solution 함수를 완성해주세요.",Medium
+C107,셀프 넘버,acmicpc,https://www.acmicpc.net/problem/4673,백준,셀프 넘버는 1949년 인도 수학자 D.R. Kaprekar가 이름 붙였다. 양의 정수 n에 대해서 d(n)을 n과 n의 각 자리수를 더하는 함수라고 정의하자. 10000보다 작거나 같은 셀프 넘버를 한 줄에 하나씩 출력하는 프로그램을 작성하시오.,Medium
+C109,숫자카드2,acmicpc,https://www.acmicpc.net/problem/10816,백준,"숫자 카드는 정수 하나가 적혀져 있는 카드이다. 상근이는 숫자 카드 N개를 가지고 있다. 정수 M개가 주어졌을 때, 이 수가 적혀있는 숫자 카드를 상근이가 몇 개 가지고 있는지 구하는 프로그램을 작성",Easy
+C110,신나는 함수 실행,acmicpc,https://www.acmicpc.net/problem/9184,백준,"위의 함수를 구현하는 것은 매우 쉽다. 하지만, 그대로 구현하면 값을 구하는데 매우 오랜 시간이 걸린다. (예를 들면, a=15, b=15, c=15) a, b, c가 주어졌을 때, w(a, b, c)를 출력하는 프로그램을 작성하시오",Medium
+C111,01 타일,acmicpc,https://www.acmicpc.net/problem/1904,백준,우리의 목표는 N이 주어졌을 때 지원이가 만들 수 있는 모든 가짓수를 세는 것이다. 단 타일들은 무한히 많은 것으로 가정하자.,Medium
+C112,파도반 수열,acmicpc,https://www.acmicpc.net/problem/9461,백준,"N이 주어졌을 때, 나선 P(N)을 구하는 프로그램을 작성하시오.",Medium
+C113,K번째 수,acmicpc,https://www.acmicpc.net/problem/1300,백준,"N×N인 배열 A가 있다. A의 I행 J열의 값은 I*J이다. 이 수를 모두 1차원 배열 B에 넣으면 B의 크기는 N*N이 된다. B를 오름차순 정렬했을 때, B[k]를 구해보자.",Medium
+C114,미로탐색,acmicpc,https://www.acmicpc.net/problem/2178,백준,"미로에서 1은 이동할 수 있는 칸을 나타내고, 0은 이동할 수 없는 칸을 나타낸다. 이러한 미로가 주어졌을 때, (1, 1)에서 출발하여 (N, M)의 위치로 이동할 때 지나야 하는 최소의 칸 수를 구하는 프로그램을 작성",Medium
+C115,A와 B 2,acmicpc,https://www.acmicpc.net/problem/12919,백준,자열 S를 연산을 통해 문자열 T로 바꿀 수 있는지 여부를 판단하는 문제,Medium
+C116,사전 순 최대 공통 부분 수열,acmicpc,https://www.acmicpc.net/problem/30805,백준,수열 A와 수열 B가 공통으로 갖는 부분 수열들 중 사전 순으로 가장 나중인 것을 구하는 문제,Medium
+C117,크로스 컨트리,acmicpc,https://www.acmicpc.net/problem/9017,백준,"모든 선수들의 등수가 주어졌을 때, 상위 네 명의 점수 합으로 우승팀을 구하는 문제",Medium
+C118,사탕 가게,acmicpc,https://www.acmicpc.net/problem/4781,백준,주어진 예산 내에서 사탕의 칼로리 합이 가장 크게 되도록 사탕을 구매하는 문제,Medium
+C119,PPAP,acmicpc,https://www.acmicpc.net/problem/16120,백준,주어진 문자열이 PPAP 문자열인지 판별하는 문제,Medium
+C120,평범한 배낭,acmicpc,https://www.acmicpc.net/problem/12865,백준,준서가 배낭에 넣을 수 있는 물건들의 가치 합의 최댓값을 구하는 문제,Medium
+C121,소문난 칠공주,acmicpc,https://www.acmicpc.net/problem/1941,백준,"여학생반의 자리 배치도가 주어졌을 때, ‘소문난 칠공주’를 결성할 수 있는 모든 경우의 수를 구하는 문제",Medium
+C122,행복 유치원,acmicpc,https://www.acmicpc.net/problem/13164,백준,원생들을 K개의 인접한 조로 나누어 키 차이 합의 최소 비용을 구하는 문제,Medium
+C123,이전 순열,acmicpc,https://www.acmicpc.net/problem/10973,백준,주어진 순열의 사전순으로 바로 이전 순열을 구하는 문,Medium
+C124,오등큰수,acmicpc,https://www.acmicpc.net/problem/17299,백준,"크기가 N인 수열 A = A1, A2, ..., AN이 있다. 수열의 각 원소 Ai에 대해서 오등큰수 NGF(i)를 구하는 문제",Easy
+C125,타일 채우기,acmicpc,https://www.acmicpc.net/problem/2133,백준,"3×N 크기의 벽을 2×1, 1×2 크기의 타일로 채우는 경우의 수를 구하는 문제",Medium
+C126,종이의 개수,acmicpc,https://www.acmicpc.net/problem/1780,백준,주어진 배열을 규칙에 따라 숫자별로 구분하는 문제,Medium
+C127,나이트의 이동,acmicpc,https://www.acmicpc.net/problem/7562,백준,그래프 탐색을 이용하여 나이트의 최소 이동 횟수를 구하는 문제,Medium
+C128,Ezreal 여눈부터 가네 ㅈㅈ,acmicpc,https://www.acmicpc.net/problem/20500,백준,"0으로 시작하지 않고 1과5로만 구성된 N자리 양의 정수 중에서, 15의 배수의 개수를 찾는 문제",Medium
+C129,토마토,acmicpc,https://www.acmicpc.net/problem/7576,백준,주어진 상황에서 토마토가 모두 익을 때까지 최소 날짜를 출력하는 문제,Medium
+C130,조이스틱,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42860,programmers,그리디,Medium
+C131,섬 연결하기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42861,programmers,최소 비용으로 모든 노드 연결,Medium
+C132,N 으로 표현,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42895,programmers,"숫자 N과 number가 주어질 때, N과 사칙연산만 사용해서 표현 할 수 있는 방법 중 N 사용횟수의 최솟값",Medium
+C133,사칙연산,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/1843,programmers,"문자열 형태의 숫자와, 더하기 기호(""+""), 뺄셈 기호(""-"")가 들어있는 배열 arr가 매개변수로 주어질 때, 서로 다른 연산순서의 계산 결과 중 최댓값을 return ",Medium
+C134,도둑질,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42897,programmers,"각 집들은 서로 인접한 집들과 방범장치가 연결되어 있기 때문에 인접한 두 집을 털면 경보가 울립니다.
+
+각 집에 있는 돈이 담긴 배열 money가 주어질 때, 도둑이 훔칠 수 있는 돈의 최댓값을 return",Medium
+C135,아이템 줍기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/87694,programmers,"지형을 나타내는 직사각형이 담긴 2차원 배열 rectangle, 초기 캐릭터의 위치 characterX, characterY, 아이템의 위치 itemX, itemY가 solution 함수의 매개변수로 주어질 때, 캐릭터가 아이템을 줍기 위해 이동해야 하는 가장 짧은 거리",Medium
+C136,여행경로,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/43164,programmers,"항공권 정보가 담긴 2차원 배열 tickets가 매개변수로 주어질 때, 방문하는 공항 경로를 배열에 담아 return 하도록 solution 함수를 작성해주세요.",Medium
+C137,펴즐 조각 채우기,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/84021,programmers,"현재 게임 보드의 상태 game_board, 테이블 위에 놓인 퍼즐 조각의 상태 table이 매개변수로 주어집니다. 규칙에 맞게 최대한 많은 퍼즐 조각을 채워 넣을 경우, 총 몇 칸을 채울 수 있는지 return 하도록 solution 함수를 완성해주세요.",Medium
+C138,배달,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/12978,programmers,"N개의 마을로 이루어진 나라가 있습니다. 이 나라의 각 마을에는 1부터 N까지의 번호가 각각 하나씩 부여되어 있습니다. 각 마을은 양방향으로 통행할 수 있는 도로로 연결되어 있는데, 서로 다른 마을 간에 이동할 때는 이 도로를 지나야 합니다. 도로를 지날 때 걸리는 시간은 도로별로 다릅니다. 현재 1번 마을에 있는 음식점에서 각 마을로 음식 배달을 하려고 합니다. 각 마을로부터 음식 주문을 받으려고 하는데, N개의 마을 중에서 K 시간 이하로 배달이 가능한 마을에서만 주문을 받으려고 합니다.",Medium
+C139,산 모양 타일링,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/258705,programmers,"2n+1개의 정삼각형으로 구성된 타일 모양을 정삼각형과 정삼각형 2개를 합친 사다리꼴로 덮었을 때, 덮을 수 있는 경우의 수를 구해서 10007로 나눈 값을 구하시오.",Medium
+C140,숨바꼭질,acmicpc,https://www.acmicpc.net/problem/1697,백준,"숨바꼭질 중이다. 수빈이와 동생의 위치가 주어졌을 때, 수빈이가 동생을 찾을 수 있는 가장 빠른 시간을 구하라.",Medium
+C141,유기농 배추,acmicpc,https://www.acmicpc.net/problem/1012,백준,"배추밭의 정보가 주어졌을 때, 모든 배추를 지키기 위한 최소의 배추흰지렁이 수를 구하라.",Medium
+C142,주식,acmicpc,https://www.acmicpc.net/problem/11501,백준,미래를 예상하는 홍준이가 얻을 수 있는 최대 이익을 계산한다.,Medium
+C143,돌 게임,acmicpc,https://www.acmicpc.net/problem/9655,백준,돌 게임을 했을 때 이기는 사람을 구하라. ,Medium
+C144,북극곰은 괄호를 찢어,acmicpc,https://www.acmicpc.net/problem/25918,백준,"매일 O와 X를 보면 ()와 )(로 찢는 북극곰이 있다. 길이 N의 괄호 문자열 S를 만들고자 할 때, 원하는문자열을 만들기 위해 걸리는 최소 일수를 구하라. ",Medium
+C145,크리스마스 선물,acmicpc,https://www.acmicpc.net/problem/14235,백준,"산타가 선물을 나눠줄 것이다. 차례대로 방문한 아이들과 거점지의 정보들이 주어졌을 때, 아이들이 준 선물들의 가치들을 출력하라.",Medium
+C146,트럭,acmicpc,https://www.acmicpc.net/problem/13335,백준,"다리의 길이와 다리의 최대하중, 그리고 다리를 건너려는 트럭들의 무게가 순서대로 주어졌을 때, 모든 트럭이 다리를 건너는 최단시간을 구하라.",Medium
+C147,강의실 배정,acmicpc,https://www.acmicpc.net/problem/11000,백준," Si에 시작해서 Ti에 끝나는 N개의 수업이 주어졌을 때, 모든 수업을 가능하게 하는 최소 강의실의 개수를 구하라.",Medium
+C148,문자열 폭발,acmicpc,https://www.acmicpc.net/problem/9935,백준,문자열 사이에 폭발 문자열이 숨겨져 있을 시 특정 규칙에 따라 폭발한다. 모든 폭발이 끝난 후 남은 문자열을 출력하라.,Medium
+C149,도영이가 만든 맛있는 음식,acmicpc,https://www.acmicpc.net/problem/2961,백준,"신맛은 사용한 재료의 신맛의 곱이고, 쓴맛은 합이다. 재료의 신맛(S)과 쓴맛(B)이 주어졌을 때, 신맛과 쓴맛의 차이가 가장 작은 요리를 만드는 프로그램을 작성하라.",Medium
+C150,치킨 배달,acmicpc,https://www.acmicpc.net/problem/15686,백준,도시에 M개의 치킨집을 남겼을 때 얻을 수 있는 최소의 치킨 거리를 구하라,Medium
+C151,아이스크림 도둑 지호,acmicpc,https://www.acmicpc.net/problem/20956,백준,"특정 조건 하에 순서를 뒤바꾸며, 가장 양이 많은 것을 먹는 아이스크림 도둑 지호가 먹은 아이스크림들의 번호를 구하라. ",Medium
+C152,배,acmicpc,https://www.acmicpc.net/problem/1092,백준,무게 제한이 있는 N대의 크레인을 이용해  M개의 무게가 다른 박스를 배로 옮기는 데 드는 최소 시간을 구하라 ,Medium
+C153,LCS,acmicpc,https://www.acmicpc.net/problem/9251,백준,주어진 두 문자열에서 LCS의 길이를 찾아내 출력한다. ,Medium
+C154,AC,acmicpc,https://www.acmicpc.net/problem/5430,백준,배열에 주어진 함수들을 적용하여 변환된 결과를 출력한다. ,Medium
+C155,전화번호 목록,acmicpc,https://www.acmicpc.net/problem/5052,백준,입력된 전화번호 목록이 일관성 있는 목록인지 아닌지 판별하라 ,Medium
+C156,전깃줄,acmicpc,https://www.acmicpc.net/problem/2565,백준,교차하는 전깃 줄을 없애는 문제,Medium
+C157,별 찍기 - 10,acmicpc,https://www.acmicpc.net/problem/2447,백준,재귀를 활용한 별 찍기,Medium
+C158,하노이 탑 이동 순서,acmicpc,https://www.acmicpc.net/problem/11729,백준,하노이 탑을 푸는 횟수를 출력하는 문제,Medium
+C159,이항 계수 3,acmicpc,https://www.acmicpc.net/problem/11401,백준,분할 정복을 거듭제곱과 페르마의 소정리를 이용해 곱셈의 역원을 구하는 문제,Medium
+C160,퇴사 2,acmicpc,https://www.acmicpc.net/problem/15486,백준,주어진 기간 내에 최대로 벌 수 있는 금액을 구하는 문제,Medium
+C161,강의실,acmicpc,https://www.acmicpc.net/problem/1374,백준,강의를 진행하는데 필요한 최소 강의실의 수를 구하는 문제,Medium
+C162,뱀,acmicpc,https://www.acmicpc.net/problem/3190,백준,snake game을 구현하는 문제,Medium
+C163,토마토,acmicpc,https://www.acmicpc.net/problem/7569,백준,토마토가 다 익을 때 까지 걸리는 최소 일수를 구하는 문제,Medium
+C164,Z,acmicpc,https://www.acmicpc.net/problem/1074,백준,특정 이동 로직에 따라 2차원 배열에서 특정 위치에 몇번째로 방문하는 지 구하는 문제,Medium
+C165,탑,acmicpc,https://www.acmicpc.net/problem/2493,백준,"일직선 위에 N개의 높이가 서로 다른 탑을 수평 직선의 왼쪽부터 오른쪽 방향으로 차례로 세우고, 각 탑의 꼭대기에 레이저 송신기를 설치하였다. 모든 탑의 레이저 송신기는 레이저 신호를 지표면과 평행하게 수평 직선의 왼쪽 방향으로 발사하고, 탑의 기둥 모두에는 레이저 신호를 수신하는 장치가 설치되어 있다. 하나의 탑에서 발사된 레이저 신호는 가장 먼저 만나는 단 하나의 탑에서만 수신이 가능하다.
+탑들의 개수 N과 탑들의 높이가 주어질 때, 각각의 탑에서 발사한 레이저 신호를 어느 탑에서 수신하는지를 알아내는 프로그램을 작성하라.",Medium
+C166,괄호의 값,acmicpc,https://www.acmicpc.net/problem/2504,백준,여러분이 풀어야 할 문제는 주어진 괄호열을 읽고 그 괄호값을 앞에서 정의한대로 계산하여 출력하는 것이다.,Medium
+C167,그림,acmicpc,https://www.acmicpc.net/problem/1926,백준,"어떤 큰 도화지에 그림이 그려져 있을 때, 그 그림의 개수와, 그 그림 중 넓이가 가장 넓은 것의 넓이를 출력하여라. 단, 그림이라는 것은 1로 연결된 것을 한 그림이라고 정의하자. 가로나 세로로 연결된 것은 연결이 된 것이고 대각선으로 연결이 된 것은 떨어진 그림이다. 그림의 넓이란 그림에 포함된 1의 개수이다.",Medium
+C168,불!,acmicpc,https://www.acmicpc.net/problem/4179,백준,"지훈이는 미로에서 일을 한다. 지훈이를 미로에서 탈출하도록 도와주자!
+미로에서의 지훈이의 위치와 불이 붙은 위치를 감안해서 지훈이가 불에 타기전에 탈출할 수 있는지의 여부, 그리고 얼마나 빨리 탈출할 수 있는지를 결정해야한다.
+지훈이와 불은 매 분마다 한칸씩 수평또는 수직으로(비스듬하게 이동하지 않는다) 이동한다.
+불은 각 지점에서 네 방향으로 확산된다.
+지훈이는 미로의 가장자리에 접한 공간에서 탈출할 수 있다.
+지훈이와 불은 벽이 있는 공간은 통과하지 못한다.",Medium
+C169,기타 레슨,acmicpc,https://www.acmicpc.net/problem/2343,백준,"M개의 블루레이에 모든 기타 강의 동영상을 녹화하기로 했다. 이때, 블루레이의 크기(녹화 가능한 길이)를 최소로 하려고 한다. 단, M개의 블루레이는 모두 같은 크기이어야 한다. 강의의 길이가 분 단위(자연수)로 주어진다. 이때, 가능한 블루레이의 크기 중 최소를 구하는 프로그램을 작성하는 문제",Medium
+C170,과자 나눠주기,acmicpc,https://www.acmicpc.net/problem/16401,백준,"M명의 조카가 있고 N개의 과자가 있을 때, 조카 1명에게 줄 수 있는 막대 과자의 최대 길이를 구하는 문제",Medium
+C171,세 수의 합,acmicpc,https://www.acmicpc.net/problem/2295,백준,"N(5 ≤ N ≤ 1,000)개의 자연수들로 이루어진 집합 U가 있다. 이 중에서 적당히 세 수를 골랐을 때, 그 세 수의 합 d도 U안에 포함되는 경우가 있을 수 있다. 이러한 경우들 중에서, 가장 큰 d를 찾는 문제",Medium
+C172,수 묶기,acmicpc,https://www.acmicpc.net/problem/1744,백준,"길이가 N인 수열이 주어졌을 때, 수열의 두 수를 묶어 곱한 뒤 더하여 합을 최대로 만드는 문제이다.",Medium
+C173,카드 정렬하기,acmicpc,https://www.acmicpc.net/problem/1715,백준,"정렬된 두 묶음의 숫자 카드가 있을 때, 두 묶음을 합쳐서 다시 정렬된 하나의 묶음을 만드는 데 필요한 최소 비교 횟수를 구하는 문제이다.",Medium
+C174,거짓말,acmicpc,https://www.acmicpc.net/problem/1043,백준,"진실을 아는 사람이 있는 파티에서는 거짓말을 할 수 없다. 어떤 사람이 어떤 파티에서는 진실을 듣고, 다른 파티에서는 과장된 이야기를 들었을 때도 지민이는 거짓말쟁이로 알려지게 된다. 지민이가 모든 파티에 참가하여 과장된 이야기를 할 수 있는 파티의 최대 개수를 구하는 문제이다.",Medium
+C175,이분 그래프,acmicpc,https://www.acmicpc.net/problem/1707,백준,주어진 그래프가 이분 그래프인지 판별하는 문제이다.,Medium
+C176,여행 가자,acmicpc,https://www.acmicpc.net/problem/1976,백준,"N개의 도시와 M개의 여행 계획이 주어졌을 때, 여행 계획이 가능한지 판별하는 문제이다.",Medium
+C177,점수따먹기,acmicpc,https://www.acmicpc.net/problem/1749,백준,부분행렬 내부 원소의 합이 최대가 되도록 하는 부분행렬 찾기,Medium
+C178,수도배관공사,acmicpc,https://www.acmicpc.net/problem/2073,백준,특정 길이를 만족하는 수도관의 조합 중 가장 용량이 큰 조합 찾기,Medium
+C179,앱,acmicpc,https://www.acmicpc.net/problem/7579,백준,최소의 비용으로 앱을 비활성화하는 조합 찾기,Medium
+C180,호텔,acmicpc,https://www.acmicpc.net/problem/1106,백준,고객을 적어도 특정 수만큼 늘리기 위해 투자해야 하는 돈의 최솟값 구하기,Medium
+C181,수강 과목,acmicpc,https://www.acmicpc.net/problem/17845,백준,특정 시간 이내에 중요도의 합이 최대가 되도록 하는 과목의 조합 찾기,Medium
+C182,함께 블록 쌓기,acmicpc,https://www.acmicpc.net/problem/18427,백준,"학생당 최대 1개의 블록을 사용하여, 특정 높이의 탑을 쌓을 수 있는 경우의 수 구하기",Medium
+C183,알파벳,acmicpc,https://www.acmicpc.net/problem/1987,백준,중복되지 않는 알파벳을 거쳐 지나갈 수 있는 최대 칸 수 구하기,Medium
+C184,파이프 옮기기 1,acmicpc,https://www.acmicpc.net/problem/17070,백준,"벽에 닿지 않게 파이프를 (N, N)까지 연결하는 경우의 수 구하기",Medium
+C185,숨바꼭질 3,acmicpc,https://www.acmicpc.net/problem/13549,백준,1칸 이동 혹은 순간이동을 통해 특정 위치에 도달하는 최소 시간 구하기,Medium
+C186,마을의 친밀도,acmicpc,https://www.acmicpc.net/problem/9763,백준,한 마을과 이어진 두 마을의 맨해튼 거리의 합이 최소가 되는 조합 찾기,Medium
+C187,정산소,acmicpc,https://www.acmicpc.net/problem/11735,백준,특정 행 혹은 열을 더하고 그 행 또는 열의 값을 모두 0으로 치환하는 쿼리 수행하기,Medium
+C188,녹색 옷 입은 애가 젤다지?,acmicpc,https://www.acmicpc.net/problem/4485,백준,특정 위치로 가기까지의 가중치가 가장 적은 경로 구하기,Medium
+C189,미로만들기,acmicpc,https://www.acmicpc.net/problem/2665,백준,시작 방에서 끝 방으로 가는 데까지 거쳐야 하는 검은 칸의 최솟값 구하기,Medium
+C190,서강그라운드,acmicpc,https://www.acmicpc.net/problem/14938,백준,특정 위치에서 시작했을 때 주어진 범위 내에서 얻을 수 있는 가치의 합이 가장 커지는 경우 구하기,Medium
+C191,회장뽑기,acmicpc,https://www.acmicpc.net/problem/2660,백준,"모든 회원과 친구가 되는 가장 작은 네트워크의 크기를 구하고, 네트워크의 크기가 가장 작은 사람들 찾기",Medium
+C192,택배 배송,acmicpc,https://www.acmicpc.net/problem/5972,백준,특정 위치로 가기까지의 가중치가 가장 적은 경로 구하기,Medium
+C193,중량제한,acmicpc,https://www.acmicpc.net/problem/1939,백준,출발지와 도착지 사이에 있는 다리의 중량의 최솟값이 최대가 되는 조합을 찾는 문제,Medium
+C194,토끼가 정보섬에 올라온 이유,acmicpc,https://www.acmicpc.net/problem/17130,백준,"오른쪽으로만 이동할 수 있는 토끼가 임의의 쪽문에 도착했을 때, 당근을 가장 많이 경우하는 경로 찾기",Medium
+C195,올라올라,acmicpc,https://www.acmicpc.net/problem/31235,백준,"[i, i+k) 범위 내 최댓값을 i번째 원소로 가지는 길이가 N-k+1인 수열 B를 만들 때, B가 오름차순이 되도록 하는 k의 최솟값 찾기",Medium
+C196,커플 파괴자 민욱이 (Small),acmicpc,https://www.acmicpc.net/problem/30516,백준,N명의 사람을 M개의 그룹으로 나눈 뒤 그룹의 순서만 바꿔 커플이 이웃하지 않도록 할 때의 M의 최솟값과 각 그룹의 순서 출력하기,Medium
+C197,Frog Jump,acmicpc,https://www.acmicpc.net/problem/26107,백준,"개구리가 겹치거나 인접한 연잎을 자유롭게 통과하고 그렇지 않은 경우에 대해 점프로 이동할 수 있다고 할 때, 특정 경로를 따라 이동하는 동안의 점프한 길이의 합 구하기",Medium
+C198,지뢰찾기,acmicpc,https://www.acmicpc.net/problem/2140,백준,보드의 테두리만 열려있고 그 외에는 닫혀있는 지뢰찾기 보드에서 지뢰가 있을 수 있는 최대 개수 구하기,Medium
+C199,규칙적인 보스돌이,acmicpc,https://www.acmicpc.net/problem/29792,백준,주어진 시간과 캐릭터로 보스를 잡아 얻을 수 있는 메소의 합의 최댓값 구하기,Medium
+C200,라라와 용맥 변환,acmicpc,https://www.acmicpc.net/problem/29793,백준,"소환수를 소환하는 스킬을 사용하며 이동하는 절차를 반복할 때, 모든 몬스터를 처치할 수 있는 경우 중 스킬 사용의 최소 횟수 구하기",Medium
+C201,엘나스의 용사,acmicpc,https://www.acmicpc.net/problem/29794,백준,"매일 자신의 레벨 이하의 몬스터 중 가장 높은 레벨의 몬스터가 있는 층으로 이동하여 레벨을 1 올리는 절차를 반복할 때, 층을 오르내리는 시간을 단축시키기 위해 마법석을 배치하고자 한다. 이때, 모든 용사의 층 내에서의 이동 시간 합계가 최소가 되도록 하는 마법석의 위치와 특정 기간 동안 마법석이 단축시킨 용사들의 이동 시간 합계 구하기",Medium
+C202,꼬인 전깃줄,acmicpc,https://www.acmicpc.net/problem/1365,백준,교차하는 전깃줄이 없도록 하기 위해 없애야 할 전깃줄의 최소 개수 구하기,Medium
+C203,선분 교차 1,acmicpc,https://www.acmicpc.net/problem/17386,백준,"두 선분이 주어졌을 때, 두 선분이 교차하는 지 확인한다. 단, 두 선분을 구성하는 점들 중 세 점이 일직선 위에 있는 경우는 없다.",Medium
+C204,달려달려,acmicpc,https://www.acmicpc.net/problem/1757,백준,N분 동안 달리거나 쉬는 과정을 선택하여 갈 수 있는 최장거리 구하기,Medium
+C205,A와 B,acmicpc,https://www.acmicpc.net/problem/12904,백준,문자열 S를 연산을 통해 문자열 T로 바꿀 수 있는지 여부를 판단하는 문제,Medium
+C206,제기차기,acmicpc,https://www.acmicpc.net/problem/23830,백준,"제기차기 점수가 주어졌을 때, 특정 규칙에 따라 계산된 점수의 크기가 S 이상이 되도록 하는 K의 최솟값 찾기",Medium
+C207,사건은 다가와 (Easy),acmicpc,https://www.acmicpc.net/problem/32198,백준,매초 1의 속도로 움직일 때 특정 시간에 발생하는 카리나의 body bang을 피할 수 있는지 판별하고 피할 수 있다면 최소 이동거리를 계산,Medium
+C208,프로세스,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42587,programmers,"대기 중인 프로세스를 순서에 맞게 실행시키고, 원하는 프로세스가 몇 번째에 끝나는지 알아내자",Medium
+C209,디스크 컨트롤러,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42627,programmers,"디스크들의 우선순위를 정하여 실행시키고, 평균 반환시간을 구하자",Medium
+C210,가장 먼 노드,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/49189,programmers,1번 노드에서 가장 멀리 떨어져 있는 노드의 개수를 구해라,Medium
+C211,순위,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/49191,programmers,"현재 가지고 있는 선수들의 경기 기록으로, 확실하게 순위를 알 수 있는 사람은 몇 명인가? ",Medium
+C212,순위,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/49191,programmers,"현재 가지고 있는 선수들의 경기 기록으로, 확실하게 순위를 알 수 있는 사람은 몇 명인가? ",Medium
+C213,행렬 곱셈 순서,acmicpc,https://www.acmicpc.net/problem/11049,백준,"행렬 N개의 크기가 주어졌을 때, 모든 행렬을 곱하는데 필요한 곱셈 연산 횟수의 최솟값을 구하기",Medium
+C214,퇴사,acmicpc,https://www.acmicpc.net/problem/14501,백준,주어진 기간 내에 최대로 벌 수 있는 금액을 구하는 문제,Medium
+C215,색종이 만들기,acmicpc,https://www.acmicpc.net/problem/2630,백준,"잘라진 햐얀색,파란색 색종이의 개수를 구하라",Medium
+C216,IOIOI,acmicpc,https://www.acmicpc.net/problem/5525,백준,"I와 O로만 이루어진 문자열 S와 정수 N이 주어졌을 때, S안에 PN이 몇 군데 포함되어 있는지 구하라",Medium
+C217,숨바꼭질2,acmicpc,https://www.acmicpc.net/problem/12851,백준,"숨바꼭질 중이다. 수빈이와 동생의 위치가 주어졌을 때, 수빈이가 동생을 찾을 수 있는 가장 빠른 시간과 방법의 개수를 구하라.",Medium
+C218,숨바꼭질3,acmicpc,https://www.acmicpc.net/problem/13549,백준,"숨바꼭질 중이다. 수빈이와 동생의 위치가 주어졌을 때, 수빈이가 동생을 찾을 수 있는 가장 빠른 시간을 구하라.",Medium
+C219,숨바꼭질4,acmicpc,https://www.acmicpc.net/problem/13913,백준,"숨바꼭질 중이다. 수빈이와 동생의 위치가 주어졌을 때, 수빈이가 동생을 찾을 수 있는 가장 빠른 시간과 경로를 구하라.",Medium
+C220,회의실 배정,acmicpc,https://www.acmicpc.net/problem/1931,백준,"한 개의 회의실이 있는데 이를 사용하고자 하는 N개의 회의에 대하여 회의실 사용표를 만들려고 한다. 각 회의 I에 대해 시작시간과 끝나는 시간이 주어져 있고, 각 회의가 겹치지 않게 하면서 회의실을 사용할 수 있는 회의의 최대 개수를 찾아보자. 단, 회의는 한번 시작하면 중간에 중단될 수 없으며 한 회의가 끝나는 것과 동시에 다음 회의가 시작될 수 있다. 회의의 시작시간과 끝나는 시간이 같을 수도 있다. 이 경우에는 시작하자마자 끝나는 것으로 생각하면 된다.",Medium
+C221,숫자 정사각형,acmicpc,https://www.acmicpc.net/problem/1051,백준,"N×M크기의 직사각형이 있다. 각 칸에는 한 자리 숫자가 적혀 있다. 이 직사각형에서 꼭짓점에 쓰여 있는 수가 모두 같은 가장 큰 정사각형을 찾는 프로그램을 작성하시오. 이때, 정사각형은 행 또는 열에 평행해야 한다.",Medium
+C222,치킨치킨치킨,acmicpc,https://www.acmicpc.net/problem/16439,백준,"N명의 고리 회원들은 치킨을 주문하고자 합니다.
+치킨은 총 M가지 종류가 있고 회원마다 특정 치킨의 선호도가 있습니다. 한 사람의 만족도는 시킨 치킨 중에서 선호도가 가장 큰 값으로 결정됩니다. 진수는 회원들의 만족도의 합이 최대가 되도록 치킨을 주문하고자 합니다.
+시키는 치킨의 종류가 많아질수록 치킨을 튀기는 데에 걸리는 시간도 길어지기 때문에 최대 세 가지 종류의 치킨만 시키고자 합니다.
+진수를 도와 가능한 만족도의 합의 최댓값을 구해주세요.",Medium
+C223,테트로미노,acmicpc,https://www.acmicpc.net/problem/14500,백준,"폴리오미노란 크기가 1×1인 정사각형을 여러 개 이어서 붙인 도형이며, 다음과 같은 조건을 만족해야 한다.
+
+정사각형은 서로 겹치면 안 된다.
+도형은 모두 연결되어 있어야 한다.
+정사각형의 변끼리 연결되어 있어야 한다. 즉, 꼭짓점과 꼭짓점만 맞닿아 있으면 안 된다.
+정사각형 4개를 이어 붙인 폴리오미노는 테트로미노라고 하며, 다음과 같은 5가지가 있다.
+
+아름이는 크기가 N×M인 종이 위에 테트로미노 하나를 놓으려고 한다. 종이는 1×1 크기의 칸으로 나누어져 있으며, 각각의 칸에는 정수가 하나 쓰여 있다.
+
+테트로미노 하나를 적절히 놓아서 테트로미노가 놓인 칸에 쓰여 있는 수들의 합을 최대로 하는 프로그램을 작성하시오.
+
+테트로미노는 반드시 한 정사각형이 정확히 하나의 칸을 포함하도록 놓아야 하며, 회전이나 대칭을 시켜도 된다.",Medium
+C224,케익 배달,acmicpc,https://www.acmicpc.net/problem/2159,백준,주어진 모든 점들의 상하좌우칸 중 하나를 지나는 최단 거리를 구하는 문제,Medium
+C225,회문수,acmicpc,https://www.acmicpc.net/problem/30446,백준,주어진 수보다 작은 회문수를 모두 구하는 문제,Medium
+C226,Road Reconstruction,acmicpc,https://www.acmicpc.net/problem/20046,백준,"벽이 존재하는 간선 가중치가 0, 1, 2인 보드에서 최소 비용을 묻는 문제이다.",Medium
+C227,동전 옮기기,acmicpc,https://www.acmicpc.net/problem/20047,백준,"두 종류의 동전이 일렬로 있을 때, '두 손가락 이동'을 한 번 시행해서 목표를 만들 수 있는지 묻는 문제이다.",Medium
+C228,공 바꾸기,acmicpc,https://www.acmicpc.net/problem/10813,백준,"공을 어떻게 바꿀지가 주어졌을 때, M번 공을 바꾼 이후에 각 바구니에 어떤 공이 들어있는지 구하는 프로그램을 작성하시오.",Medium
+C229,오큰수,acmicpc,https://www.acmicpc.net/problem/17298,백준,"크기가 N인 수열 A = A1, A2, ..., AN이 있다. 수열의 각 원소 Ai에 대해서 오큰수 NGE(i)를 구하는 문제",Medium
+C230,합분해,acmicpc,https://www.acmicpc.net/problem/2225,백준,0부터 N까지의 정수 K개를 더해서 그 합이 N이 되는 경우의 수를 구하는 문제,Medium
+C231,베르트랑 공준,acmicpc,https://www.acmicpc.net/problem/4948,백준,"자연수 n이 주어졌을때, n보다 크고, 2n보다 작거나 같은 소수의 개수를 구하는 문제",Medium
+C232,수열과 쿼리 38,acmicpc,https://www.acmicpc.net/problem/18917,백준,배열에 규칙에 따라 쿼리를 수행하는 문제,Medium
+C233,스택 수열,acmicpc,https://www.acmicpc.net/problem/1874,백준,주어진 수열을 스택을 이용하여 만드는 문제,Medium
+C234,Yacht Dice,acmicpc,https://www.acmicpc.net/problem/27162,백준,게임 규칙을 보고 얻을 수 있는 점수의 최댓값을 구하는 문제,Medium
+D001,경재와 대환이의 돌게임,swexpert,https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AW2y9NKqPfkDFATy&categoryId=AW2y9NKqPfkDFATy&categoryType=CODE,swexpert,"빨간돌R,파란돌B로 해당규칙에 따라 돌게임을 진행할때  자기차례에 아무것도 할 수 없는 사람이 패배하는데 누가 게임을 이기는지 구하는 문제",Medium
+D002,ACM 호텔,acmicpc,https://www.acmicpc.net/problem/10250,백준,"엘리베이터로부터 가장 가까운 거리부터, 낮은 층수부터 호실을 배정하여 N번째 손님에게 배정해야하는 방번호를 계산하는 문제 ",Easy
+D003,점프 (목록 중 95번),codeground,https://www.codeground.org/practice%20%2095%EB%B2%88%20%EB%AC%B8%EC%A0%9C,codeground,f(x)를 좌표 x인 목표점에 도달하는 최소 점프 횟수라고 할때 f(x)~f(y)중 최대값을 구하는 문제. 목표점은 한칸씩 이동하며 도달할 수 있고 다시 1칸으로 리셋할 수 있음.,Hard
+D004,키로거,acmicpc,https://www.acmicpc.net/problem/5397,백준,"알파벳 대문자, 소문자, 숫자, 백스페이스, 화살표로 이루어진 비밀번호 알아내기",Easy
+D005,듣보잡,acmicpc,https://www.acmicpc.net/problem/1764,백준,듣도 못한 명단과 보도 못한 명단이 주어질 때 듣지도 보지도 못한 명단을 구하는 문제,Easy
+D006,다슬이의 연봉인상,swexpert,https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWFUu2_aAg4DFAVB&categoryId=AWFUu2_aAg4DFAVB&categoryType=CODE,swexpert,"신입 사원이 채용된 순서와 첫 연봉과 상사의 번호가 주어졌을 때, 새로운 직원이 뽑힐 때 마다, 연봉인상을 받는 직원의 수를 다 더한 값을 출력",Hard
+D007,Median of Two Sorted Arrays,leet,https://leetcode.com/problems/median-of-two-sorted-arrays/,leetcode,두 정렬된 배열에서 중간 값을 반환하는 문제. 단 O(log (m+n)),Hard
+D008,Best Time to Buy and Sell Stock III,leet,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/,leetcode,"price[i]가 i번째 날에 주어진 주식의 가격일때, 달성할 수 있는 최대 이익 찾기",Hard
+D009,욕심쟁이 판다,acmicpc,https://www.acmicpc.net/problem/1937,백준,"n × n 크기의 대나무 숲이 주어져 있을 때, 판다가 최대한 많은 칸을 이동하려면 어떤 경로를 통하여 움직여야 하는지 구하기",Medium
+D010,Wildcard Matching,leet,https://leetcode.com/problems/wildcard-matching/,leetcode,입력 문자열(s)와 패턴(p)이 지정된 경우 '?' 및 '*'에 대한 지원을 통해 와일드카드 패턴 일치를 구현,Hard
+D011,First Missing Positive,leet,https://leetcode.com/problems/first-missing-positive/,leetcode,정렬되지 않은 정수 배열 nums가 주어지면 가장 작은 누락된 양의 정수를 찾기,Hard
+D012,로봇 청소기,acmicpc,https://www.acmicpc.net/problem/14503,백준,"로봇 청소기가 주어졌을 때, 청소하는 영역의 개수를 구하는 프로그램을 작성하시오.",Medium
+D013,베스트 앨범,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42579,programmers,"노래의 장르를 나타내는 문자열 배열 genres와 노래별 재생 횟수를 나타내는 정수 배열 plays가 주어질 때, 베스트 앨범에 들어갈 노래의 고유 번호를 순서대로 return 하도록 solution 함수를 완성하세요.",Hard
+D014,이중우선순위큐,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/42628,programmers,"이중 우선순위 큐가 할 연산 operations가 매개변수로 주어질 때, 모든 연산을 처리한 후 큐가 비어있으면 [0,0] 비어있지 않으면 [최댓값, 최솟값]을 return 하도록 solution 함수를 구현해주세요.",Hard
+D015,정수삼각형,programmers,https://school.programmers.co.kr/learn/courses/30/lessons/43105,programmers,"삼각형의 정보가 담긴 배열 triangle이 매개변수로 주어질 때, 거쳐간 숫자의 최댓값을 return 하도록 solution 함수를 완성하세요.",Hard
+D016,좌표 압축,acmicpc,https://www.acmicpc.net/problem/18870,백준,"X1, X2, ..., XN에 좌표 압축을 적용한 결과 X'1, X'2, ..., X'N를 출력해보자.",Hard
+D017,후위 표기식,acmicpc,https://www.acmicpc.net/problem/1918,백준,중위 표기식이 주어졌을 때 후위 표기식으로 고치는 프로그램을 작성하시오,Hard
+D018,사탕상자,acmicpc,https://www.acmicpc.net/problem/2243,백준,수 많은 사탕 중에 적절한 사탕을 선택하는 문제,Hard
+D019,거의 소수,acmicpc,https://www.acmicpc.net/problem/1456,백준,"어떤 수가 소수의 N제곱(N>=2) 꼴일 때, 이를 '거의 소수'라고 한다. 두 수 A와 B가 주어지면, A이상 B이하인 거의 소수의 개수를 구하는 문제이다.",Hard
+D020,오일러 피,acmicpc,https://www.acmicpc.net/problem/11689,백준,"자연수 n이 주어졌을 때, GCD(n, k) = 1을 만족하는 1 이상 n 이하의 자연수 k의 개수를 구하는 프로그램을 작성하시오.",Hard
+D021,제곱 ㄴㄴ 수,acmicpc,https://www.acmicpc.net/problem/1016,백준,"어떤 수가 1보다 큰 제곱수로 나누어 떨어지지 않을 때, 그 수를 제곱ㄴㄴ수라고 한다. min과 max가 주어지면, min보다 크거나 같고, max보다 작거나 같은 제곱ㄴㄴ수가 몇 개 있는지 출력한다.",Hard
+D022,칵테일,acmicpc,https://www.acmicpc.net/problem/1033,백준,"N-1개의 재료 쌍과 그들의 질량비가 주어졌을 때, 모든 재료를 사용하여 칵테일을 만들기 위한 각 재료의 최소 정수 질량비를 구하는 문제이다.",Hard
+D023,Jump Jump Championship,acmicpc,https://www.acmicpc.net/problem/1974,백준,점점 커지는 트로피의 크기에 대한 부분수열 중 가장 길이가 긴 수열 찾기,Hard
+D024,책정리,acmicpc,https://www.acmicpc.net/problem/1818,백준,책을 정렬하기 위해 재배열할 책의 최소 숫자 구하기,Hard
+D025,동전 분배,acmicpc,https://www.acmicpc.net/problem/1943,백준,"동전을 두 조합으로 나누었을 때, 각 조합의 합이 같은 경우가 존재하는지 판정하기",Hard
+D026,최솟값 찾기,acmicpc,https://www.acmicpc.net/problem/11003,백준,"특정 수열에 대한 슬라이딩 윈도우가 있을 때, 윈도우 내에 있는 최솟값을 차례대로 출력하기",Hard
+D027,외판원 순회 3,acmicpc,https://www.acmicpc.net/problem/16991,백준,"각 도시의 위치가 주어질 때, 어느 한 도시에서 출발해 N개의 도시를 모두 한 번씩 거쳐 다시 원래의 도시로 돌아오는 순회 여행 경로 중 가장 적은 비용을 들이는 경로 찾기",Hard
+D028,내 생각에 A번인 단순 dfs 문제가 이 대회에서 E번이 되어버린 건에 관하여 (Easy),acmicpc,https://www.acmicpc.net/problem/18251,백준,"Full Binary Tree에 임의의 직사각형을 그릴 때, 직사각형 내의 모든 node의 weight 합의 최댓값 구하기",Hard
+D029,백조의 호수,acmicpc,https://www.acmicpc.net/problem/3197,백준,얼음이 며칠동안 녹아야 두 백조가 만날 수 있을까?,Hard
+D030,탈옥,acmicpc,https://www.acmicpc.net/problem/9376,백준,두 죄수를 탈옥시키기 위해서 열어야 하는 문의 개수를 최소화하는 문제이다.,Hard
+D031,배열에서 이동,acmicpc,https://www.acmicpc.net/problem/1981,백준,N*N 배열에서 이동하기 위해 거쳐 간 수들 중 최댓값과 최솟값의 차이가 가장 작아지는 경우를 구하는 프로그램을 작성하시오.,Hard
